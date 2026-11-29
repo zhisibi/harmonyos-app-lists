@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-11-28",
+ "generatedAt": "2026-11-29",
  "results": [
   {
    "seed": "华为浏览器",
@@ -389,8 +389,8 @@
      "pkgName": "com.dewu.hos",
      "appId": "C5765880207853455989",
      "developerName": "上海得物信息集团有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/70fd6d9e83ad44ddbff0973dddffa4e6.webp",
-     "version": "6.5.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/cf9fbee7e41349628e03850a584f4a98.webp",
+     "version": "6.5.2"
     },
     {
      "name": "得物",
@@ -1625,8 +1625,8 @@
      "pkgName": "com.huawei.hmos.health",
      "appId": "C1167174791690463936",
      "developerName": "华为软件技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0c63994069d94acb900416e89badd363.webp",
-     "version": "17.0.10.300"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/168df2d2d28e4963b9b827cf37732df9.webp",
+     "version": "17.0.11.300"
     }
    ],
    "confirmations": [
@@ -2488,8 +2488,8 @@
      "pkgName": "com.tmri.app.harmony12123",
      "appId": "C6917559384755888642",
      "developerName": "公安部交通管理科学研究所",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a556da966f884178a7e48d9ec1e25938.webp",
-     "version": "3.5.9"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ca11799f3acc425bb3857255339cdf3c.webp",
+     "version": "3.6.0"
     }
    ],
    "confirmations": [
@@ -3380,8 +3380,8 @@
      "pkgName": "com.esscard.esscardapp_harmonyos",
      "appId": "C5765880207854065653",
      "developerName": "金保信社保卡科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1c1cd2879e6d42e3819211777b6082a1.webp",
-     "version": "4.9.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fbec1b0556334cf3adc89baf509b1cfe.webp",
+     "version": "4.9.1"
     }
    ],
    "confirmations": [
@@ -3836,8 +3836,8 @@
      "pkgName": "com.yuewen.qqreaderhm",
      "appId": "C5765880207855302287",
      "developerName": "上海阅文信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5ccf2b3e64944dcc92a459a56e11282d.webp",
-     "version": "8.2.0.888"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5b21d09d55db4d88bf6a6fb05a2c74a8.webp",
+     "version": "8.2.1.888"
     }
    ],
    "confirmations": [
@@ -4085,8 +4085,8 @@
      "pkgName": "com.lucky.luckincoffee",
      "appId": "C5765880207853341547",
      "developerName": "瑞幸咖啡（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a5c63fc9fba44343801cce19b3039bbc.webp",
-     "version": "5.6.17"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f3d8bbf6376e44239daac88108b46e92.webp",
+     "version": "5.6.20"
     }
    ],
    "confirmations": [
