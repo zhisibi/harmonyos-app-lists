@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-11-29",
+ "generatedAt": "2026-11-30",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -273,31 +273,31 @@
    ]
   },
   {
-   "name": "京东读书",
-   "agwebBundle": "com.jd.app.reader",
-   "hmBundle": "com.jd.app.reader.hos",
+   "name": "哔哩哔哩漫画",
+   "agwebBundle": "com.bilibili.comic",
+   "hmBundle": "yylx.bilibili.comic",
    "confirmedBundles": [
-    "com.jd.app.reader.hos"
+    "yylx.bilibili.comic"
    ],
    "exactHits": [
     {
-     "name": "京东读书",
-     "pkgName": "com.jd.app.reader.hos",
-     "appId": "C6917561975170776755",
-     "developerName": "北京京东叁佰陆拾度电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1bc46123e56d4680a9571c473d480698.webp",
-     "version": "4.70.08"
+     "name": "哔哩哔哩漫画",
+     "pkgName": "yylx.bilibili.comic",
+     "appId": "C5765880207855098311",
+     "developerName": "上海呵呵呵文化传播有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/72ae5cfcc37c4166931d36f760753585.webp",
+     "version": "7.7.0"
     }
    ],
    "confirmations": [
     {
-     "bundle": "com.jd.app.reader.hos",
-     "appId": "C6917561975170776755",
-     "developerName": "北京京东叁佰陆拾度电子商务有限公司",
-     "byBundlePkg": "com.jd.app.reader.hos",
-     "byBundleName": "京东读书",
-     "byIdPkg": "com.jd.app.reader.hos",
-     "byIdName": "京东读书"
+     "bundle": "yylx.bilibili.comic",
+     "appId": "C5765880207855098311",
+     "developerName": "上海呵呵呵文化传播有限公司",
+     "byBundlePkg": "yylx.bilibili.comic",
+     "byBundleName": "哔哩哔哩漫画",
+     "byIdPkg": "yylx.bilibili.comic",
+     "byIdName": "哔哩哔哩漫画"
     }
    ]
   },
@@ -339,31 +339,31 @@
    "confirmations": []
   },
   {
-   "name": "哔哩哔哩漫画",
-   "agwebBundle": "com.bilibili.comic",
-   "hmBundle": "yylx.bilibili.comic",
+   "name": "京东读书",
+   "agwebBundle": "com.jd.app.reader",
+   "hmBundle": "com.jd.app.reader.hos",
    "confirmedBundles": [
-    "yylx.bilibili.comic"
+    "com.jd.app.reader.hos"
    ],
    "exactHits": [
     {
-     "name": "哔哩哔哩漫画",
-     "pkgName": "yylx.bilibili.comic",
-     "appId": "C5765880207855098311",
-     "developerName": "上海呵呵呵文化传播有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/72ae5cfcc37c4166931d36f760753585.webp",
-     "version": "7.7.0"
+     "name": "京东读书",
+     "pkgName": "com.jd.app.reader.hos",
+     "appId": "C6917561975170776755",
+     "developerName": "北京京东叁佰陆拾度电子商务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1bc46123e56d4680a9571c473d480698.webp",
+     "version": "4.70.08"
     }
    ],
    "confirmations": [
     {
-     "bundle": "yylx.bilibili.comic",
-     "appId": "C5765880207855098311",
-     "developerName": "上海呵呵呵文化传播有限公司",
-     "byBundlePkg": "yylx.bilibili.comic",
-     "byBundleName": "哔哩哔哩漫画",
-     "byIdPkg": "yylx.bilibili.comic",
-     "byIdName": "哔哩哔哩漫画"
+     "bundle": "com.jd.app.reader.hos",
+     "appId": "C6917561975170776755",
+     "developerName": "北京京东叁佰陆拾度电子商务有限公司",
+     "byBundlePkg": "com.jd.app.reader.hos",
+     "byBundleName": "京东读书",
+     "byIdPkg": "com.jd.app.reader.hos",
+     "byIdName": "京东读书"
     }
    ]
   },
@@ -450,6 +450,35 @@
    ]
   },
   {
+   "name": "直播吧",
+   "agwebBundle": "android.zhibo8",
+   "hmBundle": "com.zhibo8.hmclient",
+   "confirmedBundles": [
+    "com.zhibo8.hmclient"
+   ],
+   "exactHits": [
+    {
+     "name": "直播吧",
+     "pkgName": "com.zhibo8.hmclient",
+     "appId": "C5765880207853341495",
+     "developerName": "厦门傲播网络科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c685c2a95a4549fba72cf937c030a330.webp",
+     "version": "1.6.6"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zhibo8.hmclient",
+     "appId": "C5765880207853341495",
+     "developerName": "厦门傲播网络科技有限公司",
+     "byBundlePkg": "com.zhibo8.hmclient",
+     "byBundleName": "直播吧",
+     "byIdPkg": "com.zhibo8.hmclient",
+     "byIdName": "直播吧"
+    }
+   ]
+  },
+  {
    "name": "Absa Banking App",
    "agwebBundle": "com.barclays.absa.banking",
    "hmBundle": null,
@@ -493,35 +522,6 @@
    "confirmedBundles": [],
    "exactHits": [],
    "confirmations": []
-  },
-  {
-   "name": "直播吧",
-   "agwebBundle": "android.zhibo8",
-   "hmBundle": "com.zhibo8.hmclient",
-   "confirmedBundles": [
-    "com.zhibo8.hmclient"
-   ],
-   "exactHits": [
-    {
-     "name": "直播吧",
-     "pkgName": "com.zhibo8.hmclient",
-     "appId": "C5765880207853341495",
-     "developerName": "厦门傲播网络科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c685c2a95a4549fba72cf937c030a330.webp",
-     "version": "1.6.6"
-    }
-   ],
-   "confirmations": [
-    {
-     "bundle": "com.zhibo8.hmclient",
-     "appId": "C5765880207853341495",
-     "developerName": "厦门傲播网络科技有限公司",
-     "byBundlePkg": "com.zhibo8.hmclient",
-     "byBundleName": "直播吧",
-     "byIdPkg": "com.zhibo8.hmclient",
-     "byIdName": "直播吧"
-    }
-   ]
   },
   {
    "name": "越野摩托车",

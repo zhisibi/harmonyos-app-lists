@@ -6,32 +6,28 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.chmnqe.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "易次元",
   "bundle": "com.netease.avg.huawei",
   "rank": 1,
   "from": "Apps",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "Opera Mini: Fast Web Browser",
   "bundle": "com.opera.mini.native",
   "rank": 1,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "暴走山地自行车2",
   "bundle": "com.bzsdzxc2apk.huawei",
   "rank": 2,
   "from": "Games",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "七猫免费小说",
@@ -40,16 +36,14 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.qimao.novel",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "CapCut",
   "bundle": "com.lemon.lvoverseas",
   "rank": 2,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "快看漫画",
@@ -58,32 +52,28 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.kuaikan.world",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "欧洲卡车模拟器",
   "bundle": "com.ozkcmnqapk.huawei",
   "rank": 3,
   "from": "Games",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "Госуслуги",
   "bundle": "ru.rostel",
   "rank": 3,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "Temu: Shop Like a Billionaire",
   "bundle": "com.einnovation.temu",
   "rank": 4,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "国产车模拟器",
@@ -92,24 +82,21 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.gccmnqhap.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "话本小说",
   "bundle": "com.huabenapp",
   "rank": 4,
   "from": "Apps",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "警车模拟2025",
   "bundle": "com.jcmn2025apk.huawei",
   "rank": 5,
   "from": "Games",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "咪咕悦看",
@@ -118,32 +105,28 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.migu.cmread.hm",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "Likee - Short Video Community",
   "bundle": "video.like.huawei",
   "rank": 5,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "百灵创作",
   "bundle": "com.abailing.write",
   "rank": 6,
   "from": "Apps",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "Ana Vodafone",
   "bundle": "com.emeint.android.myservices",
   "rank": 6,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "警车驾驶模拟",
@@ -152,18 +135,16 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.jcjsmn.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
-  "name": "京东读书",
-  "bundle": "com.jd.app.reader",
+  "name": "哔哩哔哩漫画",
+  "bundle": "com.bilibili.comic",
   "rank": 7,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.jd.app.reader.hos",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundle": "yylx.bilibili.comic",
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "挖掘机3D驾驶",
@@ -172,42 +153,37 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.wjj3djs.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "VPN Master: Free & Secure VPN",
   "bundle": "free.vpn.unblock.proxy.vpnmaster",
   "rank": 7,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
-  "name": "哔哩哔哩漫画",
-  "bundle": "com.bilibili.comic",
+  "name": "京东读书",
+  "bundle": "com.jd.app.reader",
   "rank": 8,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "yylx.bilibili.comic",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundle": "com.jd.app.reader.hos",
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "卡车模拟驾驶",
   "bundle": "com.kcmnjsapk.huawei",
   "rank": 8,
   "from": "Games",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "SHAREit lite",
   "bundle": "shareit.lite",
   "rank": 8,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "懒人听书",
@@ -216,16 +192,14 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "bubei.tingshu.hos",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "Clear Scan - PDF Scanner App",
   "bundle": "com.indymobileapp.document.scanner.huawei",
   "rank": 9,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "亚洲卡车驾驶模拟器",
@@ -234,16 +208,23 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.yzkcjsmnq.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
+ },
+ {
+  "name": "直播吧",
+  "bundle": "android.zhibo8",
+  "rank": 10,
+  "from": "Apps",
+  "bundleSource": "appgallery-web",
+  "hmBundle": "com.zhibo8.hmclient",
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "Absa Banking App",
   "bundle": "com.barclays.absa.banking",
   "rank": 10,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "疯狂特技赛车",
@@ -252,26 +233,14 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.fktjsc.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "今日看看极速版",
   "bundle": "com.syey.jinrikk",
-  "rank": 10,
-  "from": "Apps",
-  "bundleSource": "appgallery-web",
-  "stale": true
- },
- {
-  "name": "直播吧",
-  "bundle": "android.zhibo8",
   "rank": 11,
   "from": "Apps",
-  "bundleSource": "appgallery-web",
-  "hmBundle": "com.zhibo8.hmclient",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "越野摩托车",
@@ -280,16 +249,14 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.yymtc.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "Yandex Music, Books & Podcasts",
   "bundle": "ru.yandex.music",
   "rank": 11,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "虎扑",
@@ -298,16 +265,14 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.hupu.heroes",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "Outlook",
   "bundle": "com.microsoft.office.outlook",
   "rank": 12,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "开心台球",
@@ -316,8 +281,7 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.zykeji.kxtq.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "羽毛球世界巨星",
@@ -326,16 +290,14 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.biantian.ymqsjjx.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "Loklok",
   "bundle": "com.tv.loklok",
   "rank": 13,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "盐言故事",
@@ -344,16 +306,14 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.zhihu.vip.hmos",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "Radio FM",
   "bundle": "com.radio.fmradio",
   "rank": 14,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "简讯",
@@ -362,16 +322,14 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.tipsoon.harm",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "越野车山地竞速",
   "bundle": "com.yycsdjsapk.huawei",
   "rank": 14,
   "from": "Games",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "画涯",
@@ -380,16 +338,14 @@
   "from": "Apps",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.huaya.view",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "QR Code Reader - Scanner Code",
   "bundle": "com.gamma.scan.app",
   "rank": 15,
   "from": "Top",
-  "bundleSource": "appgallery-web",
-  "stale": true
+  "bundleSource": "appgallery-web"
  },
  {
   "name": "救护车驾驶",
@@ -398,8 +354,7 @@
   "from": "Games",
   "bundleSource": "appgallery-web",
   "hmBundle": "com.hm.jhcjs.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
-  "stale": true
+  "hmBundleSource": "vcck-search+ag-appinfo"
  },
  {
   "name": "越野登山赛车",

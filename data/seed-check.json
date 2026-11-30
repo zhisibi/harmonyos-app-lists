@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-11-29",
+ "generatedAt": "2026-11-30",
  "results": [
   {
    "seed": "华为浏览器",
@@ -153,8 +153,8 @@
      "pkgName": "com.tencent.mqq",
      "appId": "C5765880207854493645",
      "developerName": "腾讯科技（深圳）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d1f9dd5489fd4b5599c095229da961fb.webp",
-     "version": "9.2.80"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ce17c93e0c9f4373b84bb2fa74cda4c7.webp",
+     "version": "9.2.90"
     },
     {
      "name": "QQ",
@@ -221,8 +221,8 @@
      "pkgName": "com.alipay.mobile.client",
      "appId": "C5765880207853300119",
      "developerName": "支付宝（杭州）数字服务技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7f99853e6e26414b8b1bb62a09cdadd7.webp",
-     "version": "12.12.56.5000"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/47ef5da62ece4234a19aaf7850bd54f5.webp",
+     "version": "12.12.60.5000"
     },
     {
      "name": "支付宝",
@@ -298,8 +298,8 @@
      "pkgName": "com.xunmeng.pinduoduo.hos",
      "appId": "C5765880207855421353",
      "developerName": "上海寻梦信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/27b1fb64871f445798fd920a2b4abfca.webp",
-     "version": "8.33.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/202998d69dd24d269c633e992b7b0a35.webp",
+     "version": "8.34.0"
     }
    ],
    "confirmations": [
@@ -1937,8 +1937,8 @@
      "pkgName": "com.xunlei.thunder",
      "appId": "C5765880207854526681",
      "developerName": "深圳市迅雷网络技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a4ef6af35e514511b8b29373cfd06f1e.webp",
-     "version": "1.4.100"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/682a6961164048aaa0219a516923b471.webp",
+     "version": "1.4.200"
     }
    ],
    "confirmations": [
@@ -2134,8 +2134,8 @@
      "pkgName": "com.cgbchina.xpt.hm",
      "appId": "C5765880207854193479",
      "developerName": "广发银行股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0d6c79e2915d4f96a0f5318e31df63be.webp",
-     "version": "11.7.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/10d3cb238f484dbdb1c7dfb8448f7fb1.webp",
+     "version": "11.7.5"
     }
    ],
    "confirmations": [
@@ -2330,8 +2330,8 @@
      "pkgName": "com.netease.cloudmusic.hmpc",
      "appId": "C6917614806910795061",
      "developerName": "杭州乐读科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/fef6a386c9864c6e9cb4c5bdebbb8565.png",
-     "version": "9.6.22"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/7fca324a3f2141edbf7ac97500768552.png",
+     "version": "9.6.29"
     }
    ],
    "confirmations": [
@@ -2643,8 +2643,8 @@
      "pkgName": "com.cainiao.cainiao4hmos",
      "appId": "C5765880207854134599",
      "developerName": "杭州菜鸟物流信息科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/dd1744a85c0d46fabae8d0db514a97d5.webp",
-     "version": "8.11.411"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2a177a3efb6a4b37958007f4a25ed687.webp",
+     "version": "8.11.425"
     }
    ],
    "confirmations": [
@@ -3170,8 +3170,8 @@
      "pkgName": "cn.com.spdb.mobilebank.hos.per",
      "appId": "C5765880207854260433",
      "developerName": "上海浦东发展银行股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bec1868e27024eeabda43270770c2402.webp",
-     "version": "15.2.6"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/742fb3709b4b49c985e2a1b4f0a0cbbd.webp",
+     "version": "15.3.0"
     }
    ],
    "confirmations": [
@@ -3806,8 +3806,8 @@
      "pkgName": "com.tencent.weread.hmos",
      "appId": "C5765880207855467807",
      "developerName": "广州腾讯科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a4ff99df53f44b5e81320d4332f3a00c.webp",
-     "version": "1.0.4"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/58167540db284c348487afd5964233d0.webp",
+     "version": "10.3.0"
     }
    ],
    "confirmations": [
