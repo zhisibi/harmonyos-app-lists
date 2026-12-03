@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-03",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -68,8 +68,8 @@
      "pkgName": "com.qimao.novel",
      "appId": "C5765880207854241299",
      "developerName": "上海七猫文化传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c7c0da3e14104dd08c16920c213941f0.webp",
-     "version": "8.12.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e9a70cac50e948689cc294e30490c4fe.webp",
+     "version": "8.13.0"
     }
    ],
    "confirmations": [
@@ -351,8 +351,8 @@
      "pkgName": "com.jd.app.reader.hos",
      "appId": "C6917561975170776755",
      "developerName": "北京京东叁佰陆拾度电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1bc46123e56d4680a9571c473d480698.webp",
-     "version": "4.70.08"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/db7f6baa29a74c1188f9b7cc15efb54b.webp",
+     "version": "4.80.00"
     }
    ],
    "confirmations": [
@@ -396,8 +396,8 @@
      "pkgName": "bubei.tingshu.hos",
      "appId": "C5765880207853907497",
      "developerName": "深圳市懒人在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d150b1c74c7f44bfa44e92876c33a911.webp",
-     "version": "3.4.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c61e8dbcea4846b8b49dbf772bf38409.webp",
+     "version": "3.4.3"
     }
    ],
    "confirmations": [
