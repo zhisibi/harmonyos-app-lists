@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-04",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -68,8 +68,8 @@
      "pkgName": "com.qimao.novel",
      "appId": "C5765880207854241299",
      "developerName": "上海七猫文化传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e9a70cac50e948689cc294e30490c4fe.webp",
-     "version": "8.13.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c792d0afc65446db9b6fd568a3daac8f.webp",
+     "version": "8.13.1"
     }
    ],
    "confirmations": [
