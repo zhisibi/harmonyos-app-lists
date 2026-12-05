@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-04",
+ "generatedAt": "2026-12-05",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -713,8 +713,8 @@
      "pkgName": "com.tipsoon.harm",
      "appId": "C5765880207854167531",
      "developerName": "成都黑领科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0d11b4a0620645bab4266b6d0309c527.webp",
-     "version": "5.1.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0fe1edd69eb740128ac266bb835c6873.webp",
+     "version": "5.2.0"
     },
     {
      "name": "简讯",
