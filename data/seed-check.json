@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-05",
+ "generatedAt": "2026-12-06",
  "results": [
   {
    "seed": "华为浏览器",
@@ -3110,8 +3110,8 @@
      "pkgName": "com.eastmoney.hmn.berlin",
      "appId": "C1250032724710809984",
      "developerName": "东方财富信息股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/65c43b4657324ca5b185ced1499da753.webp",
-     "version": "1.25.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c75fcd919bdd4a47a255b319e8254edd.webp",
+     "version": "1.25.3"
     }
    ],
    "confirmations": [
@@ -3836,8 +3836,8 @@
      "pkgName": "com.yuewen.qqreaderhm",
      "appId": "C5765880207855302287",
      "developerName": "上海阅文信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/436126bbac654d4aa33e39e7d5748608.webp",
-     "version": "8.2.1.889"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3dcae820680e452597b7810db755a31a.webp",
+     "version": "8.2.1.900"
     }
    ],
    "confirmations": [
