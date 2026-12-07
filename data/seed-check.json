@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-06",
+ "generatedAt": "2026-12-07",
  "results": [
   {
    "seed": "华为浏览器",
@@ -221,8 +221,8 @@
      "pkgName": "com.alipay.mobile.client",
      "appId": "C5765880207853300119",
      "developerName": "支付宝（杭州）数字服务技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d2b6996910f240e3b9ec173ca947451d.webp",
-     "version": "12.12.60.5200"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/03c833ce125e41b7a422917b7e034ab8.webp",
+     "version": "12.12.62.5000"
     },
     {
      "name": "支付宝",
@@ -722,8 +722,8 @@
      "pkgName": "com.tencent.hm.qqmusic",
      "appId": "C5765880207853000627",
      "developerName": "腾讯音乐娱乐（深圳）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bda292e47d684f46aa74cea6fc3d5910.webp",
-     "version": "3.6.5.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/77cec675c6a44f93bcdaa7bf7ff2ac2d.webp",
+     "version": "3.6.5.2"
     }
    ],
    "confirmations": [
@@ -752,8 +752,8 @@
      "pkgName": "com.luna.hm.music",
      "appId": "C5765880207854902039",
      "developerName": "北京抖音科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/605c89de7bab44c596a55c3f8c2ee236.webp",
-     "version": "21.9.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/43dadc375e0a4b62a680f77b8cd18ac9.webp",
+     "version": "22.0.0"
     }
    ],
    "confirmations": [
@@ -919,8 +919,8 @@
      "pkgName": "com.meituan.takeaway",
      "appId": "C5765880207853978109",
      "developerName": "厦门三快在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1f6a5d6ef6e34c629d040c4fff9fb11b.webp",
-     "version": "8.87.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/560739cb59664aa59a01bc4e5e5dbe0c.webp",
+     "version": "8.88.0"
     },
     {
      "name": "美团外卖",
@@ -4209,8 +4209,8 @@
      "pkgName": "com.baidu.netdisk.hmpc",
      "appId": "C6917571717824316466",
      "developerName": "北京度友科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/13a4b2071eea4e9780f55977d35379d6.png",
-     "version": "8.11.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/3911a86829b34cef9c527b7da186f7a9.png",
+     "version": "8.10.1"
     }
    ],
    "confirmations": [
