@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "results": [
   {
    "seed": "华为浏览器",
@@ -268,8 +268,8 @@
      "pkgName": "com.jd.hm.mall",
      "appId": "C5765880207854246411",
      "developerName": "北京京东世纪贸易有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0b4f072f3e46492d9e29ab10d8bf6fe2.webp",
-     "version": "16.2.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/10f74d2e00294122a2f84097259f5293.webp",
+     "version": "16.2.50"
     }
    ],
    "confirmations": [
@@ -298,8 +298,8 @@
      "pkgName": "com.xunmeng.pinduoduo.hos",
      "appId": "C5765880207855421353",
      "developerName": "上海寻梦信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/202998d69dd24d269c633e992b7b0a35.webp",
-     "version": "8.34.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9a5c018aac8646198edad303a8cfc8f1.webp",
+     "version": "8.35.0"
     }
    ],
    "confirmations": [
@@ -328,8 +328,8 @@
      "pkgName": "com.taobao.idlefish4ohos",
      "appId": "C5765880207854392995",
      "developerName": "浙江阿里巴巴闲鱼网络科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0ace36b1f70f4ae184e243896552cd22.webp",
-     "version": "7.29.40"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9bd42c836cea4e948160f54fe99742ca.webp",
+     "version": "7.29.50"
     }
    ],
    "confirmations": [
@@ -358,8 +358,8 @@
      "pkgName": "com.vip.hosapp",
      "appId": "C5765880207853897799",
      "developerName": "广州唯品会电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3178a806ce574d7b9ecfe0b5fa8d9f07.webp",
-     "version": "9.4.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e892214572424d3b8d8bc52917972fd5.webp",
+     "version": "9.4.1"
     }
    ],
    "confirmations": [
@@ -496,8 +496,8 @@
      "pkgName": "com.ss.hm.ugc.aweme",
      "appId": "C5765880207853570783",
      "developerName": "北京抖音科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c3b50f445d8749459268df254afb6b96.webp",
-     "version": "41.4.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/df77ddefa663433ba26d8663b5a1a365.webp",
+     "version": "41.5.0"
     },
     {
      "name": "抖音",
@@ -534,8 +534,8 @@
      "pkgName": "com.kuaishou.hmapp",
      "appId": "C5765880207853819885",
      "developerName": "北京快手科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/550bf349e3c74b66a58afb6d63836792.webp",
-     "version": "14.10.42"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/564d1501720d489d8c04694e838f2bea.webp",
+     "version": "14.11.10"
     }
    ],
    "confirmations": [
@@ -654,8 +654,8 @@
      "pkgName": "com.ss.hm.article.news",
      "appId": "C5765880207854073269",
      "developerName": "北京抖音信息服务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2db0e6e753064f92be2bb54e931787fc.webp",
-     "version": "19.3.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5de3d27a78e14e07832d68c456032eed.webp",
+     "version": "19.4.0"
     }
    ],
    "confirmations": [
@@ -684,8 +684,8 @@
      "pkgName": "com.larus.nova.hm",
      "appId": "C6917560816735994213",
      "developerName": "北京春田知韵科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7ca71131583f4b398837546a4e14b63a.webp",
-     "version": "16.0.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a915dd168f1447a398b3fc4c52f742e0.webp",
+     "version": "16.1.0"
     },
     {
      "name": "豆包",
@@ -1151,7 +1151,7 @@
      "pkgName": "com.mgtv.phone",
      "appId": "C5765880207853220769",
      "developerName": "湖南快乐阳光互动娱乐传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/79c9bb1a6ae5475faf5790fb211e23fc.webp",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a10f626b2aba4f8ba7f8e27bd0c37561.webp",
      "version": "9.2.2"
     }
    ],
@@ -1211,8 +1211,8 @@
      "pkgName": "com.ss.feishu",
      "appId": "C5765880207853802505",
      "developerName": "北京飞书科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b7dad70e77274da39f4e6f39066eb5e7.webp",
-     "version": "8.8.4"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/05a89a6e0baf4362a635c977e4e28731.webp",
+     "version": "8.8.6"
     }
    ],
    "confirmations": [
@@ -1625,8 +1625,8 @@
      "pkgName": "com.huawei.hmos.health",
      "appId": "C1167174791690463936",
      "developerName": "华为软件技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/168df2d2d28e4963b9b827cf37732df9.webp",
-     "version": "17.0.11.300"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7d02c8532c7d4731bc6b77b9b71a3e78.webp",
+     "version": "17.0.11.310"
     }
    ],
    "confirmations": [
@@ -1997,8 +1997,8 @@
      "pkgName": "com.intsig.camscanner.hap",
      "appId": "C5765880207853454905",
      "developerName": "上海合合信息科技股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/724eafc7a5664f939921cbc101dbee2f.webp",
-     "version": "1.37.0.20261120"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7e2d037f137d4953add6dfd4fa016c46.webp",
+     "version": "1.38.0.20261204"
     }
    ],
    "confirmations": [
@@ -2194,8 +2194,8 @@
      "pkgName": "com.dingtalk.hmos",
      "appId": "C5765880207854012043",
      "developerName": "钉钉科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fa6ef3aaf753437fa6871b8506d3dcea.webp",
-     "version": "9.0.11"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d0a9beaa50354b5c8e7597411e6850f7.webp",
+     "version": "9.0.15"
     },
     {
      "name": "钉钉",
@@ -2360,8 +2360,8 @@
      "pkgName": "com.kugou.hmmusic",
      "appId": "C5765880207853008087",
      "developerName": "广州酷狗计算机科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9a3c724647ab479293bd6d283e80005c.webp",
-     "version": "20.4.7.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/dd6d345d72144ecebeb1b9b1a8e383c7.webp",
+     "version": "22.0.0.0"
     },
     {
      "name": "酷狗音乐",
@@ -2458,8 +2458,8 @@
      "pkgName": "me.ele.eleme",
      "appId": "C5765880207854642753",
      "developerName": "上海拉扎斯信息科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/68abf5534a1f40b4826c71e5fa4a150b.webp",
-     "version": "12.11.38"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f8ca35798c384bb59bcd4ce65a0580f2.webp",
+     "version": "12.11.68"
     }
    ],
    "confirmations": [
@@ -2673,8 +2673,8 @@
      "pkgName": "com.douban.frodo.hap",
      "appId": "C5765880207853753491",
      "developerName": "北京豆网科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3cdc1d872ec44043a731989aab49f9bc.webp",
-     "version": "7.36.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ef2f39e736af489d9e5a778f31fae09f.webp",
+     "version": "7.37.0"
     }
    ],
    "confirmations": [
@@ -3518,8 +3518,8 @@
      "pkgName": "com.suning.ebuy.hos",
      "appId": "C5765880207854634971",
      "developerName": "深圳市云网万店电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b667cf09ef5e4b66b58ad94d0fca9cc1.webp",
-     "version": "1.3.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/adc53b68823b4519b1545666283f17bb.webp",
+     "version": "1.3.4"
     }
    ],
    "confirmations": [
@@ -3716,8 +3716,8 @@
      "pkgName": "com.duowan.hyhos",
      "appId": "C5765880207854894031",
      "developerName": "广州虎牙信息科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8df90f6a780b48f8837588a829872cdd.webp",
-     "version": "2.21.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f13464fcc3ed43c1a0eed3e6675d3a1d.webp",
+     "version": "2.22.1"
     }
    ],
    "confirmations": [
@@ -4450,8 +4450,8 @@
      "pkgName": "com.gotokeep.hm.keep",
      "appId": "C5765880207854347631",
      "developerName": "北京卡路里科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/82abbd585c93410e895d1ce397ddfd36.webp",
-     "version": "2.0.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/babe553ea7af4998a1dbc693f683a98e.webp",
+     "version": "2.0.2"
     },
     {
      "name": "Keep",
@@ -4677,8 +4677,8 @@
      "pkgName": "com.catssh.zhisibi",
      "appId": "C6917618969542252973",
      "developerName": "张世博",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/cb05b37dc22a473889e970714dda54de.webp",
-     "version": "1.5.26"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2db81ce46e084ea5ac11a50db6812a41.webp",
+     "version": "1.5.29"
     }
    ],
    "confirmations": [
