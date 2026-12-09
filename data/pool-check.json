@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-09",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -68,8 +68,8 @@
      "pkgName": "com.qimao.novel",
      "appId": "C5765880207854241299",
      "developerName": "上海七猫文化传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c792d0afc65446db9b6fd568a3daac8f.webp",
-     "version": "8.13.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/70dbd8d020334e7c8b06e90bc524d170.webp",
+     "version": "8.13.2"
     }
    ],
    "confirmations": [
@@ -351,8 +351,8 @@
      "pkgName": "com.jd.app.reader.hos",
      "appId": "C6917561975170776755",
      "developerName": "北京京东叁佰陆拾度电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/db7f6baa29a74c1188f9b7cc15efb54b.webp",
-     "version": "4.80.00"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/582dddbd440d4d06b3940e46e89201e4.webp",
+     "version": "4.80.01"
     }
    ],
    "confirmations": [
@@ -713,8 +713,8 @@
      "pkgName": "com.tipsoon.harm",
      "appId": "C5765880207854167531",
      "developerName": "成都黑领科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0fe1edd69eb740128ac266bb835c6873.webp",
-     "version": "5.2.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/67aa0cbaf76943b5a3e0a85d46709773.webp",
+     "version": "5.2.1"
     },
     {
      "name": "简讯",
