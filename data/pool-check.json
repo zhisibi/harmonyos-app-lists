@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-10",
+ "generatedAt": "2026-12-11",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -285,8 +285,8 @@
      "pkgName": "yylx.bilibili.comic",
      "appId": "C5765880207855098311",
      "developerName": "上海呵呵呵文化传播有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/72ae5cfcc37c4166931d36f760753585.webp",
-     "version": "7.7.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8aa64ceddf564f3da16babbb37574d3c.webp",
+     "version": "7.8.0"
     }
    ],
    "confirmations": [
@@ -396,8 +396,8 @@
      "pkgName": "bubei.tingshu.hos",
      "appId": "C5765880207853907497",
      "developerName": "深圳市懒人在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c61e8dbcea4846b8b49dbf772bf38409.webp",
-     "version": "3.4.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a88e3c73ecc14b99aae74482e76cf09b.webp",
+     "version": "3.5.0"
     }
    ],
    "confirmations": [
@@ -676,8 +676,8 @@
      "pkgName": "com.zhihu.vip.hmos",
      "appId": "C6917571443665619579",
      "developerName": "北京智者天下科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8853680e8e504a368f035e96d65bd112.webp",
-     "version": "1.93.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/32254e9dd4f94b79a0f95ffee39b3b99.webp",
+     "version": "1.94.0"
     }
    ],
    "confirmations": [

@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-10",
+ "generatedAt": "2026-12-11",
  "results": [
   {
    "seed": "华为浏览器",
@@ -123,8 +123,8 @@
      "pkgName": "com.tencent.wechat.pc",
      "appId": "C6917570106963681171",
      "developerName": "腾讯科技（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/6dc14dda6975432880ce62f74b104d25.png",
-     "version": "4.1.13.7"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/da06d4b90a9d4ac3bd6b96c2fb5c164c.png",
+     "version": "4.1.13.9"
     }
    ],
    "confirmations": [
@@ -268,7 +268,7 @@
      "pkgName": "com.jd.hm.mall",
      "appId": "C5765880207854246411",
      "developerName": "北京京东世纪贸易有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/10f74d2e00294122a2f84097259f5293.webp",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0af02241669a4bf4972ccd5945c436da.webp",
      "version": "16.2.50"
     }
    ],
@@ -624,8 +624,8 @@
      "pkgName": "com.baidu.baiduapp",
      "appId": "C5765880207855276403",
      "developerName": "百度在线网络技术（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7df748a9557b4462b752a2a818227f0e.webp",
-     "version": "15.86.0.10"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1d2003d8b5a24116972346c371d49e4b.webp",
+     "version": "15.88.0.10"
     }
    ],
    "confirmations": [
@@ -790,8 +790,8 @@
      "pkgName": "com.ximalaya.wearnext",
      "appId": "C5765880207855879297",
      "developerName": "小雅智能平台（深圳）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/watch/9a2829203ae740d88268c84d26960f31.png",
-     "version": "1.0.25.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/watch/852613926bb9442ca1491003501d2663.png",
+     "version": "1.0.26.3"
     }
    ],
    "confirmations": [
@@ -820,8 +820,8 @@
      "pkgName": "com.amap.hmapp",
      "appId": "C1268244389566675520",
      "developerName": "北京高德图强科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f124ca383c8247ad838769660c113733.webp",
-     "version": "17.06.0.2021"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a5d36e63e9d442b49f35efdc4a6f915e.webp",
+     "version": "17.06.1.2024"
     },
     {
      "name": "高德地图",
@@ -1559,8 +1559,8 @@
      "pkgName": "com.cib.cibmbhmos",
      "appId": "C5765880207854846257",
      "developerName": "兴业银行股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/dffe5805914743d68e14119c40d23166.webp",
-     "version": "8.0.7"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f531a3cc5b014b91babb3b6e02155eb0.webp",
+     "version": "8.0.8"
     }
    ],
    "confirmations": [
@@ -1907,8 +1907,8 @@
      "pkgName": "com.uc.mobile",
      "appId": "C5765880207854396131",
      "developerName": "广州市动景计算机科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0def03c4ab0947138723a96c0f94b83d.webp",
-     "version": "19.3.2.0325"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1e5b41e49c3648728b4dbb047290e940.webp",
+     "version": "19.3.2.0326"
     }
    ],
    "confirmations": [
@@ -2428,8 +2428,8 @@
      "pkgName": "com.tencent.mapohos",
      "appId": "C6917560021126113911",
      "developerName": "深圳市腾讯计算机系统有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fc64eb62a7944942ae460ad1323ce7c4.webp",
-     "version": "11.8.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/333062fe4c124fd68d0ab6090587f7eb.webp",
+     "version": "11.9.0"
     }
    ],
    "confirmations": [
@@ -2853,8 +2853,8 @@
      "pkgName": "yylx.bilibili.comic",
      "appId": "C5765880207855098311",
      "developerName": "上海呵呵呵文化传播有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/72ae5cfcc37c4166931d36f760753585.webp",
-     "version": "7.7.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8aa64ceddf564f3da16babbb37574d3c.webp",
+     "version": "7.8.0"
     }
    ],
    "confirmations": [
@@ -2883,8 +2883,8 @@
      "pkgName": "bubei.tingshu.hos",
      "appId": "C5765880207853907497",
      "developerName": "深圳市懒人在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c61e8dbcea4846b8b49dbf772bf38409.webp",
-     "version": "3.4.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a88e3c73ecc14b99aae74482e76cf09b.webp",
+     "version": "3.5.0"
     }
    ],
    "confirmations": [
@@ -2973,8 +2973,8 @@
      "pkgName": "com.zhihu.vip.hmos",
      "appId": "C6917571443665619579",
      "developerName": "北京智者天下科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8853680e8e504a368f035e96d65bd112.webp",
-     "version": "1.93.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/32254e9dd4f94b79a0f95ffee39b3b99.webp",
+     "version": "1.94.0"
     }
    ],
    "confirmations": [
@@ -3380,8 +3380,8 @@
      "pkgName": "com.esscard.esscardapp_harmonyos",
      "appId": "C5765880207854065653",
      "developerName": "金保信社保卡科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7f6ca555d50a4bb9a584384cbdcc53b8.webp",
-     "version": "4.9.5"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/684a7c57e346412785ebf34e4856bb49.webp",
+     "version": "4.9.7"
     }
    ],
    "confirmations": [
@@ -3548,8 +3548,8 @@
      "pkgName": "com.ss.hm.ugc.aweme.livelite",
      "appId": "C6917596830735478140",
      "developerName": "北京抖音科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e32b674c561146acbcc2f6bc05da0133.webp",
-     "version": "41.2.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/cf32c12f21c649b1bb4b6a43a1c6fd83.webp",
+     "version": "41.4.0"
     }
    ],
    "confirmations": [
@@ -3746,8 +3746,8 @@
      "pkgName": "com.douyu.ho.app",
      "appId": "C5765880207854451737",
      "developerName": "武汉瓯越网视有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/217809db5ab64486bf64d1120989ff47.webp",
-     "version": "8.0.2.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/34f51f4dbabd49da845ab80ae0e5d9d0.webp",
+     "version": "8.1.0.0"
     }
    ],
    "confirmations": [
@@ -3776,8 +3776,8 @@
      "pkgName": "com.dragon.read.next",
      "appId": "C5765880207854136449",
      "developerName": "北京臻鼎科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c08784fab91c4630bf9151538ea92b60.webp",
-     "version": "7.4.7.32"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5671bef64ffd464eb9020693b5efb3d7.webp",
+     "version": "7.4.9.32"
     }
    ],
    "confirmations": [
@@ -3896,8 +3896,8 @@
      "pkgName": "com.ctrip.harmonynext",
      "appId": "C5765880207853125549",
      "developerName": "携程计算机技术（上海）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/973f8775eef04d3e8361dabfcaab4fa2.webp",
-     "version": "8.98.4"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4066924af3e54695a868605d438aa6c4.webp",
+     "version": "8.98.6"
     }
    ],
    "confirmations": [
@@ -4085,8 +4085,8 @@
      "pkgName": "com.lucky.luckincoffee",
      "appId": "C5765880207853341547",
      "developerName": "瑞幸咖啡（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f3d8bbf6376e44239daac88108b46e92.webp",
-     "version": "5.6.20"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2b2940a4eb9c449da9e9bdaa7a71c5b7.webp",
+     "version": "5.6.25"
     }
    ],
    "confirmations": [
@@ -4201,8 +4201,8 @@
      "pkgName": "com.baidu.netdisk.hmos",
      "appId": "C5765880207854410709",
      "developerName": "北京度友科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/363885bb040d48d4b6c934fb07976aab.webp",
-     "version": "13.39.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4047e805ff4a4ab3ba6d7b2b8293f10e.webp",
+     "version": "13.39.2"
     },
     {
      "name": "百度网盘",
@@ -4269,8 +4269,8 @@
      "pkgName": "com.quark.ohosbrowser",
      "appId": "C5765880207855186737",
      "developerName": "广州市动悦信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/438274d3d28047dca4b3ea6363e7be64.webp",
-     "version": "10.22.5.248"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f831a001792a4b5d9fb6b28085c18f4c.webp",
+     "version": "10.23.0.251"
     }
    ],
    "confirmations": [
