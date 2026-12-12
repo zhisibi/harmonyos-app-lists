@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-11",
+ "generatedAt": "2026-12-12",
  "results": [
   {
    "seed": "华为浏览器",
@@ -1091,8 +1091,8 @@
      "pkgName": "com.tencent.qqlivepchm",
      "appId": "C5765880207855998795",
      "developerName": "腾讯科技（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/cdb1f058227948618e72dfc319e576ce.png",
-     "version": "1.5.12"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/00b73336956245c0a944b67bb3b77966.png",
+     "version": "1.5.13"
     }
    ],
    "confirmations": [
@@ -1181,8 +1181,8 @@
      "pkgName": "com.tencent.wework.hmos",
      "appId": "C5765880207855743989",
      "developerName": "广州腾讯科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4ec46d6ab7f14dd5bdfe6d4cfc682ee4.webp",
-     "version": "0.9.20"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/096705bd3265432cb3f66c4d3398f5cc.webp",
+     "version": "0.9.21"
     }
    ],
    "confirmations": [
@@ -2519,8 +2519,8 @@
      "pkgName": "com.umetrip.hm.app",
      "appId": "C5765880207854461023",
      "developerName": "中航信移动科技股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6c4136df98794946ad24d1cc581ce85e.webp",
-     "version": "8.6.9"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/20eeeaa6d5cf4dd4b1f194b271026eb4.webp",
+     "version": "8.7.0"
     },
     {
      "name": "航旅纵横",
@@ -3110,8 +3110,8 @@
      "pkgName": "com.eastmoney.hmn.berlin",
      "appId": "C1250032724710809984",
      "developerName": "东方财富信息股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c75fcd919bdd4a47a255b319e8254edd.webp",
-     "version": "1.25.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c8cd8b96c11f4b7aad8619de44dd8a10.webp",
+     "version": "1.25.4"
     }
    ],
    "confirmations": [
@@ -4124,8 +4124,8 @@
      "pkgName": "com.wudaokou.hippo_hmos",
      "appId": "C5765880207854007479",
      "developerName": "上海盒礼网络技术服务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5ab8b12c08cf42b98efaaa6c90542f67.webp",
-     "version": "8.14.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a42a293b73ba471cbe24f261970e725c.webp",
+     "version": "8.14.5.0"
     }
    ],
    "confirmations": [
@@ -4389,7 +4389,7 @@
      "pkgName": "cn.xuexi.qg4ohos",
      "appId": "C5765880207854469957",
      "developerName": "中央宣传部宣传舆情研究中心（中央宣传部思想政治工作研究所）",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ba8a2c49b5054d9986203c99d654ed80.webp",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d68fd4e2bd924ac29a94978c8eb52439.webp",
      "version": "1.12.0"
     }
    ],
