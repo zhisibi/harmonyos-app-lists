@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-12",
+ "generatedAt": "2026-12-13",
  "results": [
   {
    "seed": "华为浏览器",
@@ -3836,8 +3836,8 @@
      "pkgName": "com.yuewen.qqreaderhm",
      "appId": "C5765880207855302287",
      "developerName": "上海阅文信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3dcae820680e452597b7810db755a31a.webp",
-     "version": "8.2.1.900"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/256c3c57459c4ef0aa503cbd36d78dbe.webp",
+     "version": "9.0.0.667"
     }
    ],
    "confirmations": [
