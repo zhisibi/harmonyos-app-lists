@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-15",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -68,8 +68,8 @@
      "pkgName": "com.qimao.novel",
      "appId": "C5765880207854241299",
      "developerName": "上海七猫文化传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/70dbd8d020334e7c8b06e90bc524d170.webp",
-     "version": "8.13.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5f0e7ade7b134e168da5d520a4bf7d1b.webp",
+     "version": "8.14.0"
     }
    ],
    "confirmations": [
@@ -203,8 +203,8 @@
      "pkgName": "com.migu.cmread.hm",
      "appId": "C5765880207855018749",
      "developerName": "咪咕数字传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a7dd3bc2ed7346f8ac9ba52a255f6b46.webp",
-     "version": "11.10.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d86f9cfb1586454fbcdb4e7b61578387.webp",
+     "version": "11.11.0"
     }
    ],
    "confirmations": [
@@ -351,8 +351,8 @@
      "pkgName": "com.jd.app.reader.hos",
      "appId": "C6917561975170776755",
      "developerName": "北京京东叁佰陆拾度电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/582dddbd440d4d06b3940e46e89201e4.webp",
-     "version": "4.80.01"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/116a455a998e4faca425517e6237601c.webp",
+     "version": "4.80.05"
     }
    ],
    "confirmations": [
@@ -462,8 +462,8 @@
      "pkgName": "com.zhibo8.hmclient",
      "appId": "C5765880207853341495",
      "developerName": "厦门傲播网络科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c685c2a95a4549fba72cf937c030a330.webp",
-     "version": "1.6.6"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/64aebc58196c4d4c9704066593af23c0.webp",
+     "version": "1.6.7"
     }
    ],
    "confirmations": [
@@ -610,8 +610,8 @@
      "pkgName": "com.zykeji.kxtq.huawei",
      "appId": "C6917568155867117123",
      "developerName": "沈阳纵艺科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1b34c79e2d174de58240dc197f836848.webp",
-     "version": "1.6.3.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6d9212be085f499aa9f659c623cc4f16.webp",
+     "version": "1.6.6.0"
     }
    ],
    "confirmations": [
@@ -713,8 +713,8 @@
      "pkgName": "com.tipsoon.harm",
      "appId": "C5765880207854167531",
      "developerName": "成都黑领科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/67aa0cbaf76943b5a3e0a85d46709773.webp",
-     "version": "5.2.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a2c13da980c34f4f9f286ac51a332abb.webp",
+     "version": "5.2.2"
     },
     {
      "name": "简讯",
