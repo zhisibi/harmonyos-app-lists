@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-15",
+ "generatedAt": "2026-12-16",
  "results": [
   {
    "seed": "华为浏览器",
@@ -191,8 +191,8 @@
      "pkgName": "com.sina.weibo.stage",
      "appId": "C5765880207853243673",
      "developerName": "北京微梦创科网络技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2a91a23fabc947749865c242f54d3906.webp",
-     "version": "16.11.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3d895f1babe84207a1c06bf7c20d7369.webp",
+     "version": "16.12.0"
     }
    ],
    "confirmations": [
@@ -436,8 +436,8 @@
      "pkgName": "com.xingin.xhs_hos",
      "appId": "C5765880207852917075",
      "developerName": "行吟信息科技（上海）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4e6a296cd8444ba6b46ca7eca0614449.webp",
-     "version": "9.57.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7012c7f97e474615809a86c2a1f54951.webp",
+     "version": "9.58.0"
     }
    ],
    "confirmations": [
@@ -594,8 +594,8 @@
      "pkgName": "yylx.danmaku.bili",
      "appId": "C5765880207853448221",
      "developerName": "上海宽娱数码科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/cd0c58c49c7747019f7dbdbfaa16a842.webp",
-     "version": "8.52.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ccbf77e18a544ce98fd23647be3848b0.webp",
+     "version": "9.24.0"
     }
    ],
    "confirmations": [
@@ -722,8 +722,8 @@
      "pkgName": "com.tencent.hm.qqmusic",
      "appId": "C5765880207853000627",
      "developerName": "腾讯音乐娱乐（深圳）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/abcbb6ec41bf46b6b730d2b993218570.webp",
-     "version": "3.7.0.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0e6417e0843f4754936edd36e2fed986.webp",
+     "version": "3.7.0.3"
     }
    ],
    "confirmations": [
@@ -888,8 +888,8 @@
      "pkgName": "com.sankuai.hmeituan",
      "appId": "C5765880207853190259",
      "developerName": "厦门三快在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b0709a8aa0184481b050c142ea2b4f18.webp",
-     "version": "12.71.202"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e22f06ab11f446d48c7f142bfcbedd4d.webp",
+     "version": "12.71.402"
     }
    ],
    "confirmations": [
@@ -919,8 +919,8 @@
      "pkgName": "com.meituan.takeaway",
      "appId": "C5765880207853978109",
      "developerName": "厦门三快在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fd041e3621cb4e909a6c7755ca9a4ea3.webp",
-     "version": "8.88.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9c6bcb0a1d8f4b4f99180cc2c38bd493.webp",
+     "version": "8.88.3"
     },
     {
      "name": "美团外卖",
@@ -2360,8 +2360,8 @@
      "pkgName": "com.kugou.hmmusic",
      "appId": "C5765880207853008087",
      "developerName": "广州酷狗计算机科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/64c4183d7e5c4111af534b701fa0f1d6.webp",
-     "version": "22.0.0.7"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/48189bbcebb54b9a92b3e45ca5b4e463.webp",
+     "version": "22.0.0.8"
     },
     {
      "name": "酷狗音乐",
@@ -4046,8 +4046,8 @@
      "pkgName": "com.mcdonalds.cma.hm",
      "appId": "C5765880207854237531",
      "developerName": "金拱门（中国）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9cfa8edd9bf341de8eb15347c198421b.webp",
-     "version": "7.0.47.1"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/33cd4db657834f46aa77d1d8f72c5deb.webp",
+     "version": "7.0.48.0"
     }
    ],
    "confirmations": [
