@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-16",
+ "generatedAt": "2026-12-17",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -396,8 +396,8 @@
      "pkgName": "bubei.tingshu.hos",
      "appId": "C5765880207853907497",
      "developerName": "深圳市懒人在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a88e3c73ecc14b99aae74482e76cf09b.webp",
-     "version": "3.5.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fd2eb4b6d4c54d15a90220db444751fd.webp",
+     "version": "3.5.1"
     }
    ],
    "confirmations": [
