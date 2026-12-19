@@ -5,8 +5,6 @@
   "rank": 1,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.chmnqe.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -39,8 +37,6 @@
   "rank": 2,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.qimao.novel",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -57,8 +53,6 @@
   "rank": 3,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.kuaikan.world",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -91,8 +85,6 @@
   "rank": 4,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.gccmnqhap.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -117,8 +109,6 @@
   "rank": 5,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.migu.cmread.hm",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -151,8 +141,6 @@
   "rank": 6,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.jcjsmn.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -161,8 +149,6 @@
   "rank": 7,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "yylx.bilibili.comic",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -171,8 +157,6 @@
   "rank": 7,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.wjj3djs.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -189,8 +173,6 @@
   "rank": 8,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.jd.app.reader.hos",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -215,8 +197,6 @@
   "rank": 9,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "bubei.tingshu.hos",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -233,8 +213,6 @@
   "rank": 9,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.yzkcjsmnq.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -243,8 +221,6 @@
   "rank": 10,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.zhibo8.hmclient",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -261,8 +237,6 @@
   "rank": 10,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.fktjsc.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -279,8 +253,6 @@
   "rank": 11,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.yymtc.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -297,8 +269,6 @@
   "rank": 12,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.hupu.heroes",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -315,8 +285,6 @@
   "rank": 12,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.zykeji.kxtq.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -325,8 +293,6 @@
   "rank": 13,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.biantian.ymqsjjx.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -343,8 +309,6 @@
   "rank": 13,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.zhihu.vip.hmos",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -361,8 +325,6 @@
   "rank": 14,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.tipsoon.harm",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -379,8 +341,6 @@
   "rank": 15,
   "from": "Apps",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.huaya.view",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -397,8 +357,6 @@
   "rank": 15,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.hm.jhcjs.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
@@ -407,8 +365,6 @@
   "rank": 15,
   "from": "Games",
   "bundleSource": "appgallery-web",
-  "hmBundle": "com.yydssc.hm.huawei",
-  "hmBundleSource": "vcck-search+ag-appinfo",
   "stale": true
  },
  {
