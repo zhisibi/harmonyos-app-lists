@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-19",
+ "generatedAt": "2026-12-20",
  "results": [
   {
    "seed": "华为浏览器",
@@ -105,37 +105,145 @@
    "seed": "微信",
    "category": "exclude",
    "verifiedBundle": "com.tencent.wechat",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.wechat"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "微信",
+     "pkgName": "com.tencent.wechat",
+     "appId": "C5765880207854244859",
+     "developerName": "腾讯科技（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e6646a2dc0d14c06b900e802ca07ec89.webp",
+     "version": "8.0.24.45"
+    },
+    {
+     "name": "微信",
+     "pkgName": "com.tencent.wechat.pc",
+     "appId": "C6917570106963681171",
+     "developerName": "腾讯科技（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/da06d4b90a9d4ac3bd6b96c2fb5c164c.png",
+     "version": "4.1.13.9"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.wechat",
+     "appId": "C5765880207854244859",
+     "developerName": "腾讯科技（北京）有限公司",
+     "byBundlePkg": "com.tencent.wechat",
+     "byBundleName": "微信",
+     "byIdPkg": "com.tencent.wechat",
+     "byIdName": "微信"
+    }
+   ]
   },
   {
    "seed": "QQ",
    "category": "exclude",
    "verifiedBundle": "com.tencent.mqq",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.mqq"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "QQ",
+     "pkgName": "com.tencent.mqq",
+     "appId": "C5765880207854493645",
+     "developerName": "腾讯科技（深圳）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ce17c93e0c9f4373b84bb2fa74cda4c7.webp",
+     "version": "9.2.90"
+    },
+    {
+     "name": "QQ",
+     "pkgName": "com.tencent.harmonyqq",
+     "appId": "C5765880207855048925",
+     "developerName": "腾讯科技（深圳）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/c8c40c39a54342db88d58194b7310a2d.png",
+     "version": "9.9.29"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.mqq",
+     "appId": "C5765880207854493645",
+     "developerName": "腾讯科技（深圳）有限公司",
+     "byBundlePkg": "com.tencent.mqq",
+     "byBundleName": "QQ",
+     "byIdPkg": "com.tencent.mqq",
+     "byIdName": "QQ"
+    }
+   ]
   },
   {
    "seed": "微博",
    "category": "exclude",
    "verifiedBundle": "com.sina.weibo.stage",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.sina.weibo.stage"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "微博",
+     "pkgName": "com.sina.weibo.stage",
+     "appId": "C5765880207853243673",
+     "developerName": "北京微梦创科网络技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3d895f1babe84207a1c06bf7c20d7369.webp",
+     "version": "16.12.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.sina.weibo.stage",
+     "appId": "C5765880207853243673",
+     "developerName": "北京微梦创科网络技术有限公司",
+     "byBundlePkg": "com.sina.weibo.stage",
+     "byBundleName": "微博",
+     "byIdPkg": "com.sina.weibo.stage",
+     "byIdName": "微博"
+    }
+   ]
   },
   {
    "seed": "支付宝",
    "category": "exclude",
    "verifiedBundle": "com.alipay.mobile.client",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.alipay.mobile.client"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "支付宝",
+     "pkgName": "com.alipay.mobile.client",
+     "appId": "C5765880207853300119",
+     "developerName": "支付宝（杭州）数字服务技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ae8d4096b2ab4db6a8919eef029270c3.webp",
+     "version": "12.12.66.5100"
+    },
+    {
+     "name": "支付宝",
+     "pkgName": "com.eg.harmonynext.watch.AlipayGwatch",
+     "appId": "C5765880207856092397",
+     "developerName": "支付宝（杭州）数字服务技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/watch/6d6b3a9b6d3c4216b0832f558441aa3a.png",
+     "version": "1.1.16.4"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.alipay.mobile.client",
+     "appId": "C5765880207853300119",
+     "developerName": "支付宝（杭州）数字服务技术有限公司",
+     "byBundlePkg": "com.alipay.mobile.client",
+     "byBundleName": "支付宝",
+     "byIdPkg": "com.alipay.mobile.client",
+     "byIdName": "支付宝"
+    }
+   ]
   },
   {
    "seed": "淘宝",
@@ -150,199 +258,729 @@
    "seed": "京东",
    "category": "exclude",
    "verifiedBundle": "com.jd.hm.mall",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.jd.hm.mall"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "京东",
+     "pkgName": "com.jd.hm.mall",
+     "appId": "C5765880207854246411",
+     "developerName": "北京京东世纪贸易有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0af02241669a4bf4972ccd5945c436da.webp",
+     "version": "16.2.50"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.jd.hm.mall",
+     "appId": "C5765880207854246411",
+     "developerName": "北京京东世纪贸易有限公司",
+     "byBundlePkg": "com.jd.hm.mall",
+     "byBundleName": "京东",
+     "byIdPkg": "com.jd.hm.mall",
+     "byIdName": "京东"
+    }
+   ]
   },
   {
    "seed": "拼多多",
    "category": "exclude",
    "verifiedBundle": "com.xunmeng.pinduoduo.hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.xunmeng.pinduoduo.hos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "拼多多",
+     "pkgName": "com.xunmeng.pinduoduo.hos",
+     "appId": "C5765880207855421353",
+     "developerName": "上海寻梦信息技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/33d15b52702847e4a28f7214889ee21f.webp",
+     "version": "8.36.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.xunmeng.pinduoduo.hos",
+     "appId": "C5765880207855421353",
+     "developerName": "上海寻梦信息技术有限公司",
+     "byBundlePkg": "com.xunmeng.pinduoduo.hos",
+     "byBundleName": "拼多多",
+     "byIdPkg": "com.xunmeng.pinduoduo.hos",
+     "byIdName": "拼多多"
+    }
+   ]
   },
   {
    "seed": "闲鱼",
    "category": "exclude",
    "verifiedBundle": "com.taobao.idlefish4ohos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.taobao.idlefish4ohos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "闲鱼",
+     "pkgName": "com.taobao.idlefish4ohos",
+     "appId": "C5765880207854392995",
+     "developerName": "浙江阿里巴巴闲鱼网络科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/06ce114de5644842948f58793915f0ca.webp",
+     "version": "7.29.60"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.taobao.idlefish4ohos",
+     "appId": "C5765880207854392995",
+     "developerName": "浙江阿里巴巴闲鱼网络科技有限公司",
+     "byBundlePkg": "com.taobao.idlefish4ohos",
+     "byBundleName": "闲鱼",
+     "byIdPkg": "com.taobao.idlefish4ohos",
+     "byIdName": "闲鱼"
+    }
+   ]
   },
   {
    "seed": "唯品会",
    "category": "exclude",
    "verifiedBundle": "com.vip.hosapp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.vip.hosapp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "唯品会",
+     "pkgName": "com.vip.hosapp",
+     "appId": "C5765880207853897799",
+     "developerName": "广州唯品会电子商务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fef1c2c76b764392ae2856a2c28b158d.webp",
+     "version": "9.5.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.vip.hosapp",
+     "appId": "C5765880207853897799",
+     "developerName": "广州唯品会电子商务有限公司",
+     "byBundlePkg": "com.vip.hosapp",
+     "byBundleName": "唯品会",
+     "byIdPkg": "com.vip.hosapp",
+     "byIdName": "唯品会"
+    }
+   ]
   },
   {
    "seed": "得物",
    "category": "exclude",
    "verifiedBundle": "com.dewu.hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.dewu.hos",
+    "com.atomicservice.6917587977421472979"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "得物",
+     "pkgName": "com.dewu.hos",
+     "appId": "C5765880207853455989",
+     "developerName": "上海得物信息集团有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9b36d058d9594c56a90a28764127a146.webp",
+     "version": "6.7.0"
+    },
+    {
+     "name": "得物",
+     "pkgName": "com.atomicservice.6917587977421472979",
+     "appId": "C6917587977421472979",
+     "developerName": "上海得物信息集团有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/cc7698b55e674b91bd7a4124162b3fc9.webp",
+     "version": "5.78.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.dewu.hos",
+     "appId": "C5765880207853455989",
+     "developerName": "上海得物信息集团有限公司",
+     "byBundlePkg": "com.dewu.hos",
+     "byBundleName": "得物",
+     "byIdPkg": "com.dewu.hos",
+     "byIdName": "得物"
+    },
+    {
+     "bundle": "com.atomicservice.6917587977421472979",
+     "appId": "C6917587977421472979",
+     "developerName": "上海得物信息集团有限公司",
+     "byBundlePkg": "com.atomicservice.6917587977421472979",
+     "byBundleName": "得物",
+     "byIdPkg": "com.atomicservice.6917587977421472979",
+     "byIdName": "得物"
+    }
+   ]
   },
   {
    "seed": "小红书",
    "category": "exclude",
    "verifiedBundle": "com.xingin.xhs_hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.xingin.xhs_hos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "小红书",
+     "pkgName": "com.xingin.xhs_hos",
+     "appId": "C5765880207852917075",
+     "developerName": "行吟信息科技（上海）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7012c7f97e474615809a86c2a1f54951.webp",
+     "version": "9.58.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.xingin.xhs_hos",
+     "appId": "C5765880207852917075",
+     "developerName": "行吟信息科技（上海）有限公司",
+     "byBundlePkg": "com.xingin.xhs_hos",
+     "byBundleName": "小红书",
+     "byIdPkg": "com.xingin.xhs_hos",
+     "byIdName": "小红书"
+    }
+   ]
   },
   {
    "seed": "知乎",
    "category": "exclude",
    "verifiedBundle": "com.zhihu.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.zhihu.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "知乎",
+     "pkgName": "com.zhihu.hmos",
+     "appId": "C5765880207853190821",
+     "developerName": "智者四海（北京）技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a3ebfa43274a4a078446c57e2af099b9.webp",
+     "version": "11.20.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zhihu.hmos",
+     "appId": "C5765880207853190821",
+     "developerName": "智者四海（北京）技术有限公司",
+     "byBundlePkg": "com.zhihu.hmos",
+     "byBundleName": "知乎",
+     "byIdPkg": "com.zhihu.hmos",
+     "byIdName": "知乎"
+    }
+   ]
   },
   {
    "seed": "抖音",
    "category": "exclude",
    "verifiedBundle": "com.ss.hm.ugc.aweme",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ss.hm.ugc.aweme"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "抖音",
+     "pkgName": "com.ss.hm.ugc.aweme",
+     "appId": "C5765880207853570783",
+     "developerName": "北京抖音科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d72d6dec09f249ea8479be2e36cd5a4d.webp",
+     "version": "41.6.0"
+    },
+    {
+     "name": "抖音",
+     "pkgName": "com.ss.ohpc.ugc.aweme",
+     "appId": "C5765880207856155789",
+     "developerName": "北京抖音科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/54f265bc760e4c5e9495a8413331be2a.png",
+     "version": "6.0.415"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ss.hm.ugc.aweme",
+     "appId": "C5765880207853570783",
+     "developerName": "北京抖音科技有限公司",
+     "byBundlePkg": "com.ss.hm.ugc.aweme",
+     "byBundleName": "抖音",
+     "byIdPkg": "com.ss.hm.ugc.aweme",
+     "byIdName": "抖音"
+    }
+   ]
   },
   {
    "seed": "快手",
    "category": "exclude",
    "verifiedBundle": "com.kuaishou.hmapp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.kuaishou.hmapp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "快手",
+     "pkgName": "com.kuaishou.hmapp",
+     "appId": "C5765880207853819885",
+     "developerName": "北京快手科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e2883b5d6a714c008dcaf72ca8e86697.webp",
+     "version": "14.11.20"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.kuaishou.hmapp",
+     "appId": "C5765880207853819885",
+     "developerName": "北京快手科技有限公司",
+     "byBundlePkg": "com.kuaishou.hmapp",
+     "byBundleName": "快手",
+     "byIdPkg": "com.kuaishou.hmapp",
+     "byIdName": "快手"
+    }
+   ]
   },
   {
    "seed": "快手极速版",
    "category": "exclude",
    "verifiedBundle": "com.kuaishou.hmnebula",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.kuaishou.hmnebula"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "快手极速版",
+     "pkgName": "com.kuaishou.hmnebula",
+     "appId": "C5765880207854418971",
+     "developerName": "北京快手科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bce388c1ea5b44f68bcae5a55841b2c7.webp",
+     "version": "14.11.20"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.kuaishou.hmnebula",
+     "appId": "C5765880207854418971",
+     "developerName": "北京快手科技有限公司",
+     "byBundlePkg": "com.kuaishou.hmnebula",
+     "byBundleName": "快手极速版",
+     "byIdPkg": "com.kuaishou.hmnebula",
+     "byIdName": "快手极速版"
+    }
+   ]
   },
   {
    "seed": "哔哩哔哩",
    "category": "exclude",
    "verifiedBundle": "yylx.danmaku.bili",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "yylx.danmaku.bili"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "哔哩哔哩",
+     "pkgName": "yylx.danmaku.bili",
+     "appId": "C5765880207853448221",
+     "developerName": "上海宽娱数码科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2af14ea9580b4699a229ba1dbb04dd59.webp",
+     "version": "9.24.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "yylx.danmaku.bili",
+     "appId": "C5765880207853448221",
+     "developerName": "上海宽娱数码科技有限公司",
+     "byBundlePkg": "yylx.danmaku.bili",
+     "byBundleName": "哔哩哔哩",
+     "byIdPkg": "yylx.danmaku.bili",
+     "byIdName": "哔哩哔哩"
+    }
+   ]
   },
   {
    "seed": "百度",
    "category": "exclude",
    "verifiedBundle": "com.baidu.baiduapp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.baidu.baiduapp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "百度",
+     "pkgName": "com.baidu.baiduapp",
+     "appId": "C5765880207855276403",
+     "developerName": "百度在线网络技术（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1d2003d8b5a24116972346c371d49e4b.webp",
+     "version": "15.88.0.10"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.baidu.baiduapp",
+     "appId": "C5765880207855276403",
+     "developerName": "百度在线网络技术（北京）有限公司",
+     "byBundlePkg": "com.baidu.baiduapp",
+     "byBundleName": "百度",
+     "byIdPkg": "com.baidu.baiduapp",
+     "byIdName": "百度"
+    }
+   ]
   },
   {
    "seed": "今日头条",
    "category": "exclude",
    "verifiedBundle": "com.ss.hm.article.news",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ss.hm.article.news"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "今日头条",
+     "pkgName": "com.ss.hm.article.news",
+     "appId": "C5765880207854073269",
+     "developerName": "北京抖音信息服务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c6fb75ba79384438b4f8cf486ac4e92c.webp",
+     "version": "19.6.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ss.hm.article.news",
+     "appId": "C5765880207854073269",
+     "developerName": "北京抖音信息服务有限公司",
+     "byBundlePkg": "com.ss.hm.article.news",
+     "byBundleName": "今日头条",
+     "byIdPkg": "com.ss.hm.article.news",
+     "byIdName": "今日头条"
+    }
+   ]
   },
   {
    "seed": "豆包",
    "category": "exclude",
    "verifiedBundle": "com.larus.nova.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.larus.nova.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "豆包",
+     "pkgName": "com.larus.nova.hm",
+     "appId": "C6917560816735994213",
+     "developerName": "北京春田知韵科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8fafffdf2cae483496993824a8f4ffaa.webp",
+     "version": "16.2.0"
+    },
+    {
+     "name": "豆包",
+     "pkgName": "com.bot.pc.doubao",
+     "appId": "C6917615127616851417",
+     "developerName": "北京春田知韵科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/c6cd01e3193444a28664eb42220022d9.png",
+     "version": "2.37.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.larus.nova.hm",
+     "appId": "C6917560816735994213",
+     "developerName": "北京春田知韵科技有限公司",
+     "byBundlePkg": "com.larus.nova.hm",
+     "byBundleName": "豆包",
+     "byIdPkg": "com.larus.nova.hm",
+     "byIdName": "豆包"
+    }
+   ]
   },
   {
    "seed": "QQ音乐",
    "category": "exclude",
    "verifiedBundle": "com.tencent.hm.qqmusic",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.hm.qqmusic"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "QQ音乐",
+     "pkgName": "com.tencent.hm.qqmusic",
+     "appId": "C5765880207853000627",
+     "developerName": "腾讯音乐娱乐（深圳）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2d352105a5ba4d248cdead24ff066ab2.webp",
+     "version": "3.7.0.4"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.hm.qqmusic",
+     "appId": "C5765880207853000627",
+     "developerName": "腾讯音乐娱乐（深圳）有限公司",
+     "byBundlePkg": "com.tencent.hm.qqmusic",
+     "byBundleName": "QQ音乐",
+     "byIdPkg": "com.tencent.hm.qqmusic",
+     "byIdName": "QQ音乐"
+    }
+   ]
   },
   {
    "seed": "汽水音乐",
    "category": "exclude",
    "verifiedBundle": "com.luna.hm.music",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.luna.hm.music"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "汽水音乐",
+     "pkgName": "com.luna.hm.music",
+     "appId": "C5765880207854902039",
+     "developerName": "北京抖音科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7264c4c87dcd4d6aae8edd03f52f53cb.webp",
+     "version": "22.1.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.luna.hm.music",
+     "appId": "C5765880207854902039",
+     "developerName": "北京抖音科技有限公司",
+     "byBundlePkg": "com.luna.hm.music",
+     "byBundleName": "汽水音乐",
+     "byIdPkg": "com.luna.hm.music",
+     "byIdName": "汽水音乐"
+    }
+   ]
   },
   {
    "seed": "喜马拉雅",
    "category": "exclude",
    "verifiedBundle": "com.ximalaya.ting.xmharmony",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ximalaya.ting.xmharmony"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "喜马拉雅",
+     "pkgName": "com.ximalaya.ting.xmharmony",
+     "appId": "C5765880207853445853",
+     "developerName": "上海喜马拉雅科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1c7524daa6ee40d4be8717054c70f8cc.webp",
+     "version": "9.5.38.4"
+    },
+    {
+     "name": "喜马拉雅",
+     "pkgName": "com.ximalaya.wearnext",
+     "appId": "C5765880207855879297",
+     "developerName": "小雅智能平台（深圳）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/watch/852613926bb9442ca1491003501d2663.png",
+     "version": "1.0.26.3"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ximalaya.ting.xmharmony",
+     "appId": "C5765880207853445853",
+     "developerName": "上海喜马拉雅科技有限公司",
+     "byBundlePkg": "com.ximalaya.ting.xmharmony",
+     "byBundleName": "喜马拉雅",
+     "byIdPkg": "com.ximalaya.ting.xmharmony",
+     "byIdName": "喜马拉雅"
+    }
+   ]
   },
   {
    "seed": "高德地图",
    "category": "exclude",
    "verifiedBundle": "com.amap.hmapp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.amap.hmapp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "高德地图",
+     "pkgName": "com.amap.hmapp",
+     "appId": "C1268244389566675520",
+     "developerName": "北京高德图强科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a5d36e63e9d442b49f35efdc4a6f915e.webp",
+     "version": "17.06.1.2024"
+    },
+    {
+     "name": "高德地图",
+     "pkgName": "com.autonavi.watch",
+     "appId": "C549118541882731264",
+     "developerName": "北京高德云图科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/watch/b9c3d3c61de242ed92af217e32b1aec5.png",
+     "version": "1.12"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.amap.hmapp",
+     "appId": "C1268244389566675520",
+     "developerName": "北京高德图强科技有限公司",
+     "byBundlePkg": "com.amap.hmapp",
+     "byBundleName": "高德地图",
+     "byIdPkg": "com.amap.hmapp",
+     "byIdName": "高德地图"
+    }
+   ]
   },
   {
    "seed": "百度地图",
    "category": "exclude",
    "verifiedBundle": "com.baidu.hmmap",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.baidu.hmmap"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "百度地图",
+     "pkgName": "com.baidu.hmmap",
+     "appId": "C5765880207855476629",
+     "developerName": "北京百度网讯科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e010e5d9d6634d38bcfa93c005c42a95.webp",
+     "version": "1.23.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.baidu.hmmap",
+     "appId": "C5765880207855476629",
+     "developerName": "北京百度网讯科技有限公司",
+     "byBundlePkg": "com.baidu.hmmap",
+     "byBundleName": "百度地图",
+     "byIdPkg": "com.baidu.hmmap",
+     "byIdName": "百度地图"
+    }
+   ]
   },
   {
    "seed": "美团",
    "category": "exclude",
    "verifiedBundle": "com.sankuai.hmeituan",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.sankuai.hmeituan"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "美团",
+     "pkgName": "com.sankuai.hmeituan",
+     "appId": "C5765880207853190259",
+     "developerName": "厦门三快在线科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e22f06ab11f446d48c7f142bfcbedd4d.webp",
+     "version": "12.71.402"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.sankuai.hmeituan",
+     "appId": "C5765880207853190259",
+     "developerName": "厦门三快在线科技有限公司",
+     "byBundlePkg": "com.sankuai.hmeituan",
+     "byBundleName": "美团",
+     "byIdPkg": "com.sankuai.hmeituan",
+     "byIdName": "美团"
+    }
+   ]
   },
   {
    "seed": "美团外卖",
    "category": "exclude",
    "verifiedBundle": "com.meituan.takeaway",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.meituan.takeaway",
+    "com.atomicservice.6917584437461147371"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "美团外卖",
+     "pkgName": "com.meituan.takeaway",
+     "appId": "C5765880207853978109",
+     "developerName": "厦门三快在线科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9c6bcb0a1d8f4b4f99180cc2c38bd493.webp",
+     "version": "8.88.3"
+    },
+    {
+     "name": "美团外卖",
+     "pkgName": "com.atomicservice.6917584437461147371",
+     "appId": "C6917584437461147371",
+     "developerName": "厦门三快在线科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a91f2cf875d64c2a8b72ba89fe52115d.webp",
+     "version": "1.1.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.meituan.takeaway",
+     "appId": "C5765880207853978109",
+     "developerName": "厦门三快在线科技有限公司",
+     "byBundlePkg": "com.meituan.takeaway",
+     "byBundleName": "美团外卖",
+     "byIdPkg": "com.meituan.takeaway",
+     "byIdName": "美团外卖"
+    },
+    {
+     "bundle": "com.atomicservice.6917584437461147371",
+     "appId": "C6917584437461147371",
+     "developerName": "厦门三快在线科技有限公司",
+     "byBundlePkg": "com.atomicservice.6917584437461147371",
+     "byBundleName": "美团外卖",
+     "byIdPkg": "com.atomicservice.6917584437461147371",
+     "byIdName": "美团外卖"
+    }
+   ]
   },
   {
    "seed": "大众点评",
    "category": "exclude",
    "verifiedBundle": "com.sankuai.dianping",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.sankuai.dianping"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "大众点评",
+     "pkgName": "com.sankuai.dianping",
+     "appId": "C5765880207853932133",
+     "developerName": "互诚信息技术（上海）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d5ebbedb2f48441ea6547ebcedf3fc8f.webp",
+     "version": "11.77.15"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.sankuai.dianping",
+     "appId": "C5765880207853932133",
+     "developerName": "互诚信息技术（上海）有限公司",
+     "byBundlePkg": "com.sankuai.dianping",
+     "byBundleName": "大众点评",
+     "byIdPkg": "com.sankuai.dianping",
+     "byIdName": "大众点评"
+    }
+   ]
   },
   {
    "seed": "滴滴出行",
@@ -357,154 +995,537 @@
    "seed": "铁路12306",
    "category": "exclude",
    "verifiedBundle": "com.chinarailway.ticketingHM",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.chinarailway.ticketingHM"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "铁路12306",
+     "pkgName": "com.chinarailway.ticketingHM",
+     "appId": "C5765880207853771301",
+     "developerName": "中国铁道科学研究院集团有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c5818cc7c68b4166b9653cf1f53f370e.webp",
+     "version": "5.9.6.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.chinarailway.ticketingHM",
+     "appId": "C5765880207853771301",
+     "developerName": "中国铁道科学研究院集团有限公司",
+     "byBundlePkg": "com.chinarailway.ticketingHM",
+     "byBundleName": "铁路12306",
+     "byIdPkg": "com.chinarailway.ticketingHM",
+     "byIdName": "铁路12306"
+    }
+   ]
   },
   {
    "seed": "同程旅行",
    "category": "exclude",
    "verifiedBundle": "com.tongcheng.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tongcheng.hmos",
+    "com.atomicservice.5765880207853636497"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "同程旅行",
+     "pkgName": "com.tongcheng.hmos",
+     "appId": "C5765880207853077543",
+     "developerName": "同程网络科技股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ccd05ed1e09b444c8264f6abef9c1d2c.webp",
+     "version": "11.5.5.1"
+    },
+    {
+     "name": "同程旅行",
+     "pkgName": "com.atomicservice.5765880207853636497",
+     "appId": "C5765880207853636497",
+     "developerName": "艺龙网信息技术（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/447a9dcfa22649eea52a4af6632095ee.webp",
+     "version": "1.4.7"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tongcheng.hmos",
+     "appId": "C5765880207853077543",
+     "developerName": "同程网络科技股份有限公司",
+     "byBundlePkg": "com.tongcheng.hmos",
+     "byBundleName": "同程旅行",
+     "byIdPkg": "com.tongcheng.hmos",
+     "byIdName": "同程旅行"
+    },
+    {
+     "bundle": "com.atomicservice.5765880207853636497",
+     "appId": "C5765880207853636497",
+     "developerName": "艺龙网信息技术（北京）有限公司",
+     "byBundlePkg": "com.atomicservice.5765880207853636497",
+     "byBundleName": "同程旅行",
+     "byIdPkg": "com.atomicservice.5765880207853636497",
+     "byIdName": "同程旅行"
+    }
+   ]
   },
   {
    "seed": "腾讯视频",
    "category": "exclude",
    "verifiedBundle": "com.tencent.videohm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.videohm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "腾讯视频",
+     "pkgName": "com.tencent.videohm",
+     "appId": "C5765880207854575129",
+     "developerName": "腾讯科技（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/153ab7a7f7fc46edb312cdf8f84050d3.webp",
+     "version": "9.05.06.13069"
+    },
+    {
+     "name": "腾讯视频",
+     "pkgName": "com.tencent.qqlivepchm",
+     "appId": "C5765880207855998795",
+     "developerName": "腾讯科技（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/1a5e1d33b354497688a2f3f4dca54174.png",
+     "version": "1.5.14"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.videohm",
+     "appId": "C5765880207854575129",
+     "developerName": "腾讯科技（北京）有限公司",
+     "byBundlePkg": "com.tencent.videohm",
+     "byBundleName": "腾讯视频",
+     "byIdPkg": "com.tencent.videohm",
+     "byIdName": "腾讯视频"
+    }
+   ]
   },
   {
    "seed": "爱奇艺",
    "category": "exclude",
    "verifiedBundle": "com.qiyi.video.hmy",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.qiyi.video.hmy"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "爱奇艺",
+     "pkgName": "com.qiyi.video.hmy",
+     "appId": "C5765880207853052103",
+     "developerName": "北京爱奇艺科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/49222b09f3d340c09861d39d01d7286b.webp",
+     "version": "3.12.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.qiyi.video.hmy",
+     "appId": "C5765880207853052103",
+     "developerName": "北京爱奇艺科技有限公司",
+     "byBundlePkg": "com.qiyi.video.hmy",
+     "byBundleName": "爱奇艺",
+     "byIdPkg": "com.qiyi.video.hmy",
+     "byIdName": "爱奇艺"
+    }
+   ]
   },
   {
    "seed": "芒果TV",
    "category": "exclude",
    "verifiedBundle": "com.mgtv.phone",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.mgtv.phone"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "芒果TV",
+     "pkgName": "com.mgtv.phone",
+     "appId": "C5765880207853220769",
+     "developerName": "湖南快乐阳光互动娱乐传媒有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9513ccf2259646efab7e3f5dc2d3e84b.webp",
+     "version": "9.2.3"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.mgtv.phone",
+     "appId": "C5765880207853220769",
+     "developerName": "湖南快乐阳光互动娱乐传媒有限公司",
+     "byBundlePkg": "com.mgtv.phone",
+     "byBundleName": "芒果TV",
+     "byIdPkg": "com.mgtv.phone",
+     "byIdName": "芒果TV"
+    }
+   ]
   },
   {
    "seed": "企业微信",
    "category": "exclude",
    "verifiedBundle": "com.tencent.wework.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.wework.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "企业微信",
+     "pkgName": "com.tencent.wework.hmos",
+     "appId": "C5765880207855743989",
+     "developerName": "广州腾讯科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/373435524484440894e67b590bc1e34f.webp",
+     "version": "0.9.22"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.wework.hmos",
+     "appId": "C5765880207855743989",
+     "developerName": "广州腾讯科技有限公司",
+     "byBundlePkg": "com.tencent.wework.hmos",
+     "byBundleName": "企业微信",
+     "byIdPkg": "com.tencent.wework.hmos",
+     "byIdName": "企业微信"
+    }
+   ]
   },
   {
    "seed": "飞书",
    "category": "exclude",
    "verifiedBundle": "com.ss.feishu",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ss.feishu"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "飞书",
+     "pkgName": "com.ss.feishu",
+     "appId": "C5765880207853802505",
+     "developerName": "北京飞书科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/98932951ff104fcb8e8ff645eaac8fb2.webp",
+     "version": "8.8.7"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ss.feishu",
+     "appId": "C5765880207853802505",
+     "developerName": "北京飞书科技有限公司",
+     "byBundlePkg": "com.ss.feishu",
+     "byBundleName": "飞书",
+     "byIdPkg": "com.ss.feishu",
+     "byIdName": "飞书"
+    }
+   ]
   },
   {
    "seed": "WPS Office",
    "category": "exclude",
    "verifiedBundle": "cn.wps.office.hap",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.wps.office.hap"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "WPS Office",
+     "pkgName": "cn.wps.office.hap",
+     "appId": "C5765880207854473781",
+     "developerName": "珠海金山办公软件有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f9529210e36e4908b3108363da0fe38b.webp",
+     "version": "12.1.3.30322"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.wps.office.hap",
+     "appId": "C5765880207854473781",
+     "developerName": "珠海金山办公软件有限公司",
+     "byBundlePkg": "cn.wps.office.hap",
+     "byBundleName": "WPS Office",
+     "byIdPkg": "cn.wps.office.hap",
+     "byIdName": "WPS Office"
+    }
+   ]
   },
   {
    "seed": "个人所得税",
    "category": "exclude",
    "verifiedBundle": "cn.gov.tax.its.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.gov.tax.its.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "个人所得税",
+     "pkgName": "cn.gov.tax.its.hm",
+     "appId": "C5765880207855037995",
+     "developerName": "国家税务总局税收大数据和风险管理局",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/96ad2af8ca1d4838b4d393ad6977e52f.webp",
+     "version": "2.3.7"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.gov.tax.its.hm",
+     "appId": "C5765880207855037995",
+     "developerName": "国家税务总局税收大数据和风险管理局",
+     "byBundlePkg": "cn.gov.tax.its.hm",
+     "byBundleName": "个人所得税",
+     "byIdPkg": "cn.gov.tax.its.hm",
+     "byIdName": "个人所得税"
+    }
+   ]
   },
   {
    "seed": "中国工商银行",
    "category": "exclude",
    "verifiedBundle": "com.icbc.harmonyclient",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.icbc.harmonyclient"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中国工商银行",
+     "pkgName": "com.icbc.harmonyclient",
+     "appId": "C5765880207853428917",
+     "developerName": "中国工商银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e0c7b35f75564e32ab845dea0e84c1c7.webp",
+     "version": "11.1.1.1.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.icbc.harmonyclient",
+     "appId": "C5765880207853428917",
+     "developerName": "中国工商银行股份有限公司",
+     "byBundlePkg": "com.icbc.harmonyclient",
+     "byBundleName": "中国工商银行",
+     "byIdPkg": "com.icbc.harmonyclient",
+     "byIdName": "中国工商银行"
+    }
+   ]
   },
   {
    "seed": "中国建设银行",
    "category": "exclude",
    "verifiedBundle": "com.ccb.mobilebank.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ccb.mobilebank.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中国建设银行",
+     "pkgName": "com.ccb.mobilebank.hm",
+     "appId": "C5765880207852970537",
+     "developerName": "中国建设银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8e3922c457d442f398664dc0b7e9cd5d.webp",
+     "version": "9.8.2"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ccb.mobilebank.hm",
+     "appId": "C5765880207852970537",
+     "developerName": "中国建设银行股份有限公司",
+     "byBundlePkg": "com.ccb.mobilebank.hm",
+     "byBundleName": "中国建设银行",
+     "byIdPkg": "com.ccb.mobilebank.hm",
+     "byIdName": "中国建设银行"
+    }
+   ]
   },
   {
    "seed": "招商银行",
    "category": "exclude",
    "verifiedBundle": "com.cmbchina.harmony",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.cmbchina.harmony"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "招商银行",
+     "pkgName": "com.cmbchina.harmony",
+     "appId": "C747770673820085120",
+     "developerName": "招商银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7609ee8923004992a9c4feb7119f9a4b.webp",
+     "version": "14.5.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.cmbchina.harmony",
+     "appId": "C747770673820085120",
+     "developerName": "招商银行股份有限公司",
+     "byBundlePkg": "com.cmbchina.harmony",
+     "byBundleName": "招商银行",
+     "byIdPkg": "com.cmbchina.harmony",
+     "byIdName": "招商银行"
+    }
+   ]
   },
   {
    "seed": "中国农业银行",
    "category": "exclude",
    "verifiedBundle": "com.bankabc.openharmonyapp.release",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.bankabc.openharmonyapp.release"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中国农业银行",
+     "pkgName": "com.bankabc.openharmonyapp.release",
+     "appId": "C5765880207853409097",
+     "developerName": "中国农业银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/70db7ad871994f74ad9420b5d92c497e.webp",
+     "version": "11.3.2"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.bankabc.openharmonyapp.release",
+     "appId": "C5765880207853409097",
+     "developerName": "中国农业银行股份有限公司",
+     "byBundlePkg": "com.bankabc.openharmonyapp.release",
+     "byBundleName": "中国农业银行",
+     "byIdPkg": "com.bankabc.openharmonyapp.release",
+     "byIdName": "中国农业银行"
+    }
+   ]
   },
   {
    "seed": "中国银行",
    "category": "exclude",
    "verifiedBundle": "com.boc.bocsoft.mbs.personal",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.boc.bocsoft.mbs.personal"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中国银行",
+     "pkgName": "com.boc.bocsoft.mbs.personal",
+     "appId": "C5765880207853435449",
+     "developerName": "中国银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4963db8dfadc4cfd999714dd085574a2.webp",
+     "version": "9.9.43"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.boc.bocsoft.mbs.personal",
+     "appId": "C5765880207853435449",
+     "developerName": "中国银行股份有限公司",
+     "byBundlePkg": "com.boc.bocsoft.mbs.personal",
+     "byBundleName": "中国银行",
+     "byIdPkg": "com.boc.bocsoft.mbs.personal",
+     "byIdName": "中国银行"
+    }
+   ]
   },
   {
    "seed": "交通银行",
    "category": "exclude",
    "verifiedBundle": "com.bankcomm.mobshos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.bankcomm.mobshos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "交通银行",
+     "pkgName": "com.bankcomm.mobshos",
+     "appId": "C5765880207853063213",
+     "developerName": "交通银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b2ba25b738d14d129e37630f7ff3482f.webp",
+     "version": "11.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.bankcomm.mobshos",
+     "appId": "C5765880207853063213",
+     "developerName": "交通银行股份有限公司",
+     "byBundlePkg": "com.bankcomm.mobshos",
+     "byBundleName": "交通银行",
+     "byIdPkg": "com.bankcomm.mobshos",
+     "byIdName": "交通银行"
+    }
+   ]
   },
   {
    "seed": "邮储银行",
    "category": "exclude",
    "verifiedBundle": "com.psbc.mbank.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.psbc.mbank.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "邮储银行",
+     "pkgName": "com.psbc.mbank.hm",
+     "appId": "C5765880207854447009",
+     "developerName": "中国邮政储蓄银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ef00bb81f9ba4906bc2bec7a5290fe98.webp",
+     "version": "12.0.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.psbc.mbank.hm",
+     "appId": "C5765880207854447009",
+     "developerName": "中国邮政储蓄银行股份有限公司",
+     "byBundlePkg": "com.psbc.mbank.hm",
+     "byBundleName": "邮储银行",
+     "byIdPkg": "com.psbc.mbank.hm",
+     "byIdName": "邮储银行"
+    }
+   ]
   },
   {
    "seed": "中信银行",
    "category": "exclude",
    "verifiedBundle": "cn.citicbank.wap",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.citicbank.wap"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中信银行",
+     "pkgName": "cn.citicbank.wap",
+     "appId": "C5765880207853963421",
+     "developerName": "中信银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8ef658c26bd34791b092cd688512b46c.webp",
+     "version": "12.3.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.citicbank.wap",
+     "appId": "C5765880207853963421",
+     "developerName": "中信银行股份有限公司",
+     "byBundlePkg": "cn.citicbank.wap",
+     "byBundleName": "中信银行",
+     "byIdPkg": "cn.citicbank.wap",
+     "byIdName": "中信银行"
+    }
+   ]
   },
   {
    "seed": "中国民生银行",
@@ -528,10 +1549,31 @@
    "seed": "兴业银行",
    "category": "exclude",
    "verifiedBundle": "com.cib.cibmbhmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.cib.cibmbhmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "兴业银行",
+     "pkgName": "com.cib.cibmbhmos",
+     "appId": "C5765880207854846257",
+     "developerName": "兴业银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f531a3cc5b014b91babb3b6e02155eb0.webp",
+     "version": "8.0.8"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.cib.cibmbhmos",
+     "appId": "C5765880207854846257",
+     "developerName": "兴业银行股份有限公司",
+     "byBundlePkg": "com.cib.cibmbhmos",
+     "byBundleName": "兴业银行",
+     "byIdPkg": "com.cib.cibmbhmos",
+     "byIdName": "兴业银行"
+    }
+   ]
   },
   {
    "seed": "华为视频",
@@ -573,109 +1615,441 @@
    "seed": "运动健康",
    "category": "exclude",
    "verifiedBundle": "com.huawei.hmos.health",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.huawei.hmos.health"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "运动健康",
+     "pkgName": "com.huawei.hmos.health",
+     "appId": "C1167174791690463936",
+     "developerName": "华为软件技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0a0bd601a78d4065bd3978795f4e41b1.webp",
+     "version": "17.0.11.320"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.huawei.hmos.health",
+     "appId": "C1167174791690463936",
+     "developerName": "华为软件技术有限公司",
+     "byBundlePkg": "com.huawei.hmos.health",
+     "byBundleName": "运动健康",
+     "byIdPkg": "com.huawei.hmos.health",
+     "byIdName": "运动健康"
+    }
+   ]
   },
   {
    "seed": "转转",
    "category": "exclude",
    "verifiedBundle": "com.zhuanzhuan.hmoszz",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.zhuanzhuan.hmoszz"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "转转",
+     "pkgName": "com.zhuanzhuan.hmoszz",
+     "appId": "C5765880207853019243",
+     "developerName": "北京转转精神科技有限责任公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a1b95ef328a3405898a261f5c15b19ed.webp",
+     "version": "10.33.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zhuanzhuan.hmoszz",
+     "appId": "C5765880207853019243",
+     "developerName": "北京转转精神科技有限责任公司",
+     "byBundlePkg": "com.zhuanzhuan.hmoszz",
+     "byBundleName": "转转",
+     "byIdPkg": "com.zhuanzhuan.hmoszz",
+     "byIdName": "转转"
+    }
+   ]
   },
   {
    "seed": "58同城",
    "category": "exclude",
    "verifiedBundle": "com.wuba.life",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.wuba.life",
+    "com.atomicservice.5765880207854893925"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "58同城",
+     "pkgName": "com.wuba.life",
+     "appId": "C5765880207853134833",
+     "developerName": "北京五八信息技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/232cb4de57f649db9491664c56cb5210.webp",
+     "version": "13.65.1"
+    },
+    {
+     "name": "58同城",
+     "pkgName": "com.atomicservice.5765880207854893925",
+     "appId": "C5765880207854893925",
+     "developerName": "北京城市网邻信息技术有限公司天津分公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/99ef816b28c54f14846f72cd278b41a5.webp",
+     "version": "1.2.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.wuba.life",
+     "appId": "C5765880207853134833",
+     "developerName": "北京五八信息技术有限公司",
+     "byBundlePkg": "com.wuba.life",
+     "byBundleName": "58同城",
+     "byIdPkg": "com.wuba.life",
+     "byIdName": "58同城"
+    },
+    {
+     "bundle": "com.atomicservice.5765880207854893925",
+     "appId": "C5765880207854893925",
+     "developerName": "北京城市网邻信息技术有限公司天津分公司",
+     "byBundlePkg": "com.atomicservice.5765880207854893925",
+     "byBundleName": "58同城",
+     "byIdPkg": "com.atomicservice.5765880207854893925",
+     "byIdName": "58同城"
+    }
+   ]
   },
   {
    "seed": "海底捞",
    "category": "exclude",
    "verifiedBundle": "com.haidilao.haros",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.haidilao.haros",
+    "com.atomicservice.6917571790488671361"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "海底捞",
+     "pkgName": "com.haidilao.haros",
+     "appId": "C5765880207854963045",
+     "developerName": "海鸿达（北京）餐饮管理有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/15c3adc238f24c789d7a0ce0864fb408.webp",
+     "version": "9.11.4"
+    },
+    {
+     "name": "海底捞",
+     "pkgName": "com.atomicservice.6917571790488671361",
+     "appId": "C6917571790488671361",
+     "developerName": "海鸿达（北京）餐饮管理有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/35ea6b75513e4b0eb754773f7d62b83a.webp",
+     "version": "1.1.2"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.haidilao.haros",
+     "appId": "C5765880207854963045",
+     "developerName": "海鸿达（北京）餐饮管理有限公司",
+     "byBundlePkg": "com.haidilao.haros",
+     "byBundleName": "海底捞",
+     "byIdPkg": "com.haidilao.haros",
+     "byIdName": "海底捞"
+    },
+    {
+     "bundle": "com.atomicservice.6917571790488671361",
+     "appId": "C6917571790488671361",
+     "developerName": "海鸿达（北京）餐饮管理有限公司",
+     "byBundlePkg": "com.atomicservice.6917571790488671361",
+     "byBundleName": "海底捞",
+     "byIdPkg": "com.atomicservice.6917571790488671361",
+     "byIdName": "海底捞"
+    }
+   ]
   },
   {
    "seed": "中国移动",
    "category": "exclude",
    "verifiedBundle": "com.chinamobile.cmcc",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.chinamobile.cmcc",
+    "com.atomicservice.5765880207854357741"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中国移动",
+     "pkgName": "com.chinamobile.cmcc",
+     "appId": "C5765880207853298313",
+     "developerName": "中移在线服务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a0da9c7a00fd44d4ba66e9113c59439a.webp",
+     "version": "12.5.9"
+    },
+    {
+     "name": "中国移动",
+     "pkgName": "com.atomicservice.5765880207854357741",
+     "appId": "C5765880207854357741",
+     "developerName": "中国移动通信有限公司销售分公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3db36a3ae8f44b2aa6b10b3dad023232.webp",
+     "version": "1.0.2"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.chinamobile.cmcc",
+     "appId": "C5765880207853298313",
+     "developerName": "中移在线服务有限公司",
+     "byBundlePkg": "com.chinamobile.cmcc",
+     "byBundleName": "中国移动",
+     "byIdPkg": "com.chinamobile.cmcc",
+     "byIdName": "中国移动"
+    },
+    {
+     "bundle": "com.atomicservice.5765880207854357741",
+     "appId": "C5765880207854357741",
+     "developerName": "中国移动通信有限公司销售分公司",
+     "byBundlePkg": "com.atomicservice.5765880207854357741",
+     "byBundleName": "中国移动",
+     "byIdPkg": "com.atomicservice.5765880207854357741",
+     "byIdName": "中国移动"
+    }
+   ]
   },
   {
    "seed": "中国联通",
    "category": "exclude",
    "verifiedBundle": "com.sinovatech.unicom.ha",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.sinovatech.unicom.ha",
+    "com.atomicservice.5765880207855787677"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中国联通",
+     "pkgName": "com.sinovatech.unicom.ha",
+     "appId": "C5765880207853800893",
+     "developerName": "中国联合网络通信集团有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1f60fa062dba47a0bcdbc80916473805.webp",
+     "version": "13.3"
+    },
+    {
+     "name": "中国联通",
+     "pkgName": "com.atomicservice.5765880207855787677",
+     "appId": "C5765880207855787677",
+     "developerName": "中国联合网络通信集团有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e7d4f50a75614a53a3d9f211f7a38a5f.webp",
+     "version": "1.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.sinovatech.unicom.ha",
+     "appId": "C5765880207853800893",
+     "developerName": "中国联合网络通信集团有限公司",
+     "byBundlePkg": "com.sinovatech.unicom.ha",
+     "byBundleName": "中国联通",
+     "byIdPkg": "com.sinovatech.unicom.ha",
+     "byIdName": "中国联通"
+    },
+    {
+     "bundle": "com.atomicservice.5765880207855787677",
+     "appId": "C5765880207855787677",
+     "developerName": "中国联合网络通信集团有限公司",
+     "byBundlePkg": "com.atomicservice.5765880207855787677",
+     "byBundleName": "中国联通",
+     "byIdPkg": "com.atomicservice.5765880207855787677",
+     "byIdName": "中国联通"
+    }
+   ]
   },
   {
    "seed": "阿里巴巴",
    "category": "exclude",
    "verifiedBundle": "com.alibaba.wireless_hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.alibaba.wireless_hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "阿里巴巴",
+     "pkgName": "com.alibaba.wireless_hmos",
+     "appId": "C5765880207853482675",
+     "developerName": "杭州阿里巴巴广告有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7300cff171b5437e8f344ddae71cbe94.webp",
+     "version": "12.31.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.alibaba.wireless_hmos",
+     "appId": "C5765880207853482675",
+     "developerName": "杭州阿里巴巴广告有限公司",
+     "byBundlePkg": "com.alibaba.wireless_hmos",
+     "byBundleName": "阿里巴巴",
+     "byIdPkg": "com.alibaba.wireless_hmos",
+     "byIdName": "阿里巴巴"
+    }
+   ]
   },
   {
    "seed": "UC浏览器",
    "category": "exclude",
    "verifiedBundle": "com.uc.mobile",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.uc.mobile"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "UC浏览器",
+     "pkgName": "com.uc.mobile",
+     "appId": "C5765880207854396131",
+     "developerName": "广州市动景计算机科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/077dfe1bdaec412ba85243c5ebecaf07.webp",
+     "version": "19.3.6.0338"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.uc.mobile",
+     "appId": "C5765880207854396131",
+     "developerName": "广州市动景计算机科技有限公司",
+     "byBundlePkg": "com.uc.mobile",
+     "byBundleName": "UC浏览器",
+     "byIdPkg": "com.uc.mobile",
+     "byIdName": "UC浏览器"
+    }
+   ]
   },
   {
    "seed": "迅雷",
    "category": "exclude",
    "verifiedBundle": "com.xunlei.thunder",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.xunlei.thunder"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "迅雷",
+     "pkgName": "com.xunlei.thunder",
+     "appId": "C5765880207854526681",
+     "developerName": "深圳市迅雷网络技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5ecb88564fc74f4ea27bb0415faf5fa5.webp",
+     "version": "1.4.301"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.xunlei.thunder",
+     "appId": "C5765880207854526681",
+     "developerName": "深圳市迅雷网络技术有限公司",
+     "byBundlePkg": "com.xunlei.thunder",
+     "byBundleName": "迅雷",
+     "byIdPkg": "com.xunlei.thunder",
+     "byIdName": "迅雷"
+    }
+   ]
   },
   {
    "seed": "搜狗输入法",
    "category": "exclude",
    "verifiedBundle": "com.sogou.input",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.sogou.input"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "搜狗输入法",
+     "pkgName": "com.sogou.input",
+     "appId": "C5765880207855275657",
+     "developerName": "北京搜狗科技发展有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7657d0ac898249c0b896200091727fa4.webp",
+     "version": "3.7.3"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.sogou.input",
+     "appId": "C5765880207855275657",
+     "developerName": "北京搜狗科技发展有限公司",
+     "byBundlePkg": "com.sogou.input",
+     "byBundleName": "搜狗输入法",
+     "byIdPkg": "com.sogou.input",
+     "byIdName": "搜狗输入法"
+    }
+   ]
   },
   {
    "seed": "扫描全能王",
    "category": "exclude",
    "verifiedBundle": "com.intsig.camscanner.hap",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.intsig.camscanner.hap"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "扫描全能王",
+     "pkgName": "com.intsig.camscanner.hap",
+     "appId": "C5765880207853454905",
+     "developerName": "上海合合信息科技股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7e2d037f137d4953add6dfd4fa016c46.webp",
+     "version": "1.38.0.20261204"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.intsig.camscanner.hap",
+     "appId": "C5765880207853454905",
+     "developerName": "上海合合信息科技股份有限公司",
+     "byBundlePkg": "com.intsig.camscanner.hap",
+     "byBundleName": "扫描全能王",
+     "byIdPkg": "com.intsig.camscanner.hap",
+     "byIdName": "扫描全能王"
+    }
+   ]
   },
   {
    "seed": "美图秀秀",
    "category": "exclude",
    "verifiedBundle": "com.meitu.meitupic",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.meitu.meitupic"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "美图秀秀",
+     "pkgName": "com.meitu.meitupic",
+     "appId": "C5765880207854648703",
+     "developerName": "厦门美图网科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b3f7981cd487469dac0e656edee3eea7.webp",
+     "version": "12.26.0"
+    },
+    {
+     "name": "美图秀秀",
+     "pkgName": "com.meitu.mtxxpro",
+     "appId": "C6917568406542402944",
+     "developerName": "厦门美图网科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/rearrowcar/64370d998e824040a19ba23210161af5.png",
+     "version": "7.8.6.4"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.meitu.meitupic",
+     "appId": "C5765880207854648703",
+     "developerName": "厦门美图网科技有限公司",
+     "byBundlePkg": "com.meitu.meitupic",
+     "byBundleName": "美图秀秀",
+     "byIdPkg": "com.meitu.meitupic",
+     "byIdName": "美图秀秀"
+    }
+   ]
   },
   {
    "seed": "中国光大银行",
@@ -690,145 +2064,531 @@
    "seed": "华夏银行",
    "category": "exclude",
    "verifiedBundle": "com.hxb.mobile.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.hxb.mobile.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "华夏银行",
+     "pkgName": "com.hxb.mobile.hm",
+     "appId": "C5765880207854354065",
+     "developerName": "华夏银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fb0fa70ea8f048cc8528611264c02231.webp",
+     "version": "7.2.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.hxb.mobile.hm",
+     "appId": "C5765880207854354065",
+     "developerName": "华夏银行股份有限公司",
+     "byBundlePkg": "com.hxb.mobile.hm",
+     "byBundleName": "华夏银行",
+     "byIdPkg": "com.hxb.mobile.hm",
+     "byIdName": "华夏银行"
+    }
+   ]
   },
   {
    "seed": "北京银行",
    "category": "exclude",
    "verifiedBundle": "com.bankofbeijing.hmobilebanking",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.bankofbeijing.hmobilebanking"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "北京银行",
+     "pkgName": "com.bankofbeijing.hmobilebanking",
+     "appId": "C5765880207853877841",
+     "developerName": "北京银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a50bd196b84d43eaba6d1c0c565a1dd2.webp",
+     "version": "11.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.bankofbeijing.hmobilebanking",
+     "appId": "C5765880207853877841",
+     "developerName": "北京银行股份有限公司",
+     "byBundlePkg": "com.bankofbeijing.hmobilebanking",
+     "byBundleName": "北京银行",
+     "byIdPkg": "com.bankofbeijing.hmobilebanking",
+     "byIdName": "北京银行"
+    }
+   ]
   },
   {
    "seed": "广发银行",
    "category": "exclude",
    "verifiedBundle": "com.cgbchina.xpt.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.cgbchina.xpt.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "广发银行",
+     "pkgName": "com.cgbchina.xpt.hm",
+     "appId": "C5765880207854193479",
+     "developerName": "广发银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/10d3cb238f484dbdb1c7dfb8448f7fb1.webp",
+     "version": "11.7.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.cgbchina.xpt.hm",
+     "appId": "C5765880207854193479",
+     "developerName": "广发银行股份有限公司",
+     "byBundlePkg": "com.cgbchina.xpt.hm",
+     "byBundleName": "广发银行",
+     "byIdPkg": "com.cgbchina.xpt.hm",
+     "byIdName": "广发银行"
+    }
+   ]
   },
   {
    "seed": "上海银行",
    "category": "exclude",
    "verifiedBundle": "cn.com.shbank.mperhm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.com.shbank.mperhm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "上海银行",
+     "pkgName": "cn.com.shbank.mperhm",
+     "appId": "C5765880207854252239",
+     "developerName": "上海银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/717193c250cd40c689bd4a2263a5cb1d.webp",
+     "version": "11.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.com.shbank.mperhm",
+     "appId": "C5765880207854252239",
+     "developerName": "上海银行股份有限公司",
+     "byBundlePkg": "cn.com.shbank.mperhm",
+     "byBundleName": "上海银行",
+     "byIdPkg": "cn.com.shbank.mperhm",
+     "byIdName": "上海银行"
+    }
+   ]
   },
   {
    "seed": "钉钉",
    "category": "exclude",
    "verifiedBundle": "com.dingtalk.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.dingtalk.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "钉钉",
+     "pkgName": "com.dingtalk.hmos",
+     "appId": "C5765880207854012043",
+     "developerName": "钉钉科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8d4aa3cc754a4cc8b27c4fe6484439a4.webp",
+     "version": "9.0.17"
+    },
+    {
+     "name": "钉钉",
+     "pkgName": "com.dingtalk.hmos.pc",
+     "appId": "C6917562670927859654",
+     "developerName": "钉钉科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/f75985cada11465e9edd84fdec3568a3.png",
+     "version": "9.0.12"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.dingtalk.hmos",
+     "appId": "C5765880207854012043",
+     "developerName": "钉钉科技有限公司",
+     "byBundlePkg": "com.dingtalk.hmos",
+     "byBundleName": "钉钉",
+     "byIdPkg": "com.dingtalk.hmos",
+     "byIdName": "钉钉"
+    }
+   ]
   },
   {
    "seed": "腾讯会议",
    "category": "exclude",
    "verifiedBundle": "com.tencent.meeting.app",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.meeting.app"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "腾讯会议",
+     "pkgName": "com.tencent.meeting.app",
+     "appId": "C5765880207855638347",
+     "developerName": "腾讯科技（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b2411f020842420ba58999a4e0eb04d0.webp",
+     "version": "3.44.12.410"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.meeting.app",
+     "appId": "C5765880207855638347",
+     "developerName": "腾讯科技（北京）有限公司",
+     "byBundlePkg": "com.tencent.meeting.app",
+     "byBundleName": "腾讯会议",
+     "byIdPkg": "com.tencent.meeting.app",
+     "byIdName": "腾讯会议"
+    }
+   ]
   },
   {
    "seed": "云闪付",
    "category": "exclude",
    "verifiedBundle": "com.unionpay.hmos.wallet",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.unionpay.hmos.wallet"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "云闪付",
+     "pkgName": "com.unionpay.hmos.wallet",
+     "appId": "C5765880207853843981",
+     "developerName": "中国银联股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/75b629a46fdf40e184f3d6de0e5e4a0c.webp",
+     "version": "10.2.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.unionpay.hmos.wallet",
+     "appId": "C5765880207853843981",
+     "developerName": "中国银联股份有限公司",
+     "byBundlePkg": "com.unionpay.hmos.wallet",
+     "byBundleName": "云闪付",
+     "byIdPkg": "com.unionpay.hmos.wallet",
+     "byIdName": "云闪付"
+    }
+   ]
   },
   {
    "seed": "天猫",
    "category": "exclude",
    "verifiedBundle": "com.tmall.tmall4hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tmall.tmall4hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "天猫",
+     "pkgName": "com.tmall.tmall4hmos",
+     "appId": "C5765880207855081457",
+     "developerName": "浙江天猫网络有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fc01aa950eed4820b68b8a30a5ad712d.webp",
+     "version": "15.96.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tmall.tmall4hmos",
+     "appId": "C5765880207855081457",
+     "developerName": "浙江天猫网络有限公司",
+     "byBundlePkg": "com.tmall.tmall4hmos",
+     "byBundleName": "天猫",
+     "byIdPkg": "com.tmall.tmall4hmos",
+     "byIdName": "天猫"
+    }
+   ]
   },
   {
    "seed": "网易云音乐",
    "category": "exclude",
    "verifiedBundle": "com.netease.cloudmusic.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.netease.cloudmusic.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "网易云音乐",
+     "pkgName": "com.netease.cloudmusic.hm",
+     "appId": "C5765880207854644683",
+     "developerName": "杭州乐读科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/63ca2ed1e8df4c6d8fc25328484b1c27.webp",
+     "version": "9.6.49"
+    },
+    {
+     "name": "网易云音乐",
+     "pkgName": "com.netease.cloudmusic.hmpc",
+     "appId": "C6917614806910795061",
+     "developerName": "杭州乐读科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/7fca324a3f2141edbf7ac97500768552.png",
+     "version": "9.6.29"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.netease.cloudmusic.hm",
+     "appId": "C5765880207854644683",
+     "developerName": "杭州乐读科技有限公司",
+     "byBundlePkg": "com.netease.cloudmusic.hm",
+     "byBundleName": "网易云音乐",
+     "byIdPkg": "com.netease.cloudmusic.hm",
+     "byIdName": "网易云音乐"
+    }
+   ]
   },
   {
    "seed": "酷狗音乐",
    "category": "exclude",
    "verifiedBundle": "com.kugou.hmmusic",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.kugou.hmmusic"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "酷狗音乐",
+     "pkgName": "com.kugou.hmmusic",
+     "appId": "C5765880207853008087",
+     "developerName": "广州酷狗计算机科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/07aca971779a4820bb6149de3fb232c9.webp",
+     "version": "22.0.0.9"
+    },
+    {
+     "name": "酷狗音乐",
+     "pkgName": "com.kugou.harmony.sportwatch",
+     "appId": "C446263437811526336",
+     "developerName": "广州酷狗计算机科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/watch/icon144/dcaa200d152e43df914c45324c938cad.png",
+     "version": "1.9.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.kugou.hmmusic",
+     "appId": "C5765880207853008087",
+     "developerName": "广州酷狗计算机科技有限公司",
+     "byBundlePkg": "com.kugou.hmmusic",
+     "byBundleName": "酷狗音乐",
+     "byIdPkg": "com.kugou.hmmusic",
+     "byIdName": "酷狗音乐"
+    }
+   ]
   },
   {
    "seed": "酷我音乐",
    "category": "exclude",
    "verifiedBundle": "com.hmkuwo.cn",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.hmkuwo.cn"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "酷我音乐",
+     "pkgName": "com.hmkuwo.cn",
+     "appId": "C5765880207855914575",
+     "developerName": "北京酷我科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/90e9f695c6cb4fcd9dd539b1d57be30a.webp",
+     "version": "1.2.5.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.hmkuwo.cn",
+     "appId": "C5765880207855914575",
+     "developerName": "北京酷我科技有限公司",
+     "byBundlePkg": "com.hmkuwo.cn",
+     "byBundleName": "酷我音乐",
+     "byIdPkg": "com.hmkuwo.cn",
+     "byIdName": "酷我音乐"
+    }
+   ]
   },
   {
    "seed": "腾讯地图",
    "category": "exclude",
    "verifiedBundle": "com.tencent.mapohos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.mapohos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "腾讯地图",
+     "pkgName": "com.tencent.mapohos",
+     "appId": "C6917560021126113911",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7e13a44966cc45d3a22c5859d2a9da94.webp",
+     "version": "11.9.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.mapohos",
+     "appId": "C6917560021126113911",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "byBundlePkg": "com.tencent.mapohos",
+     "byBundleName": "腾讯地图",
+     "byIdPkg": "com.tencent.mapohos",
+     "byIdName": "腾讯地图"
+    }
+   ]
   },
   {
    "seed": "淘宝闪购",
    "category": "exclude",
    "verifiedBundle": "me.ele.eleme",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "me.ele.eleme"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "淘宝闪购",
+     "pkgName": "me.ele.eleme",
+     "appId": "C5765880207854642753",
+     "developerName": "上海拉扎斯信息科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/05d0f34cf6724db6a2a44e646a7018a6.webp",
+     "version": "12.12.8"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "me.ele.eleme",
+     "appId": "C5765880207854642753",
+     "developerName": "上海拉扎斯信息科技有限公司",
+     "byBundlePkg": "me.ele.eleme",
+     "byBundleName": "淘宝闪购",
+     "byIdPkg": "me.ele.eleme",
+     "byIdName": "淘宝闪购"
+    }
+   ]
   },
   {
    "seed": "交管12123",
    "category": "exclude",
    "verifiedBundle": "com.tmri.app.harmony12123",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tmri.app.harmony12123"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "交管12123",
+     "pkgName": "com.tmri.app.harmony12123",
+     "appId": "C6917559384755888642",
+     "developerName": "公安部交通管理科学研究所",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6a1adde0d52842ac9e1bdb584cb1c8a0.webp",
+     "version": "3.6.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tmri.app.harmony12123",
+     "appId": "C6917559384755888642",
+     "developerName": "公安部交通管理科学研究所",
+     "byBundlePkg": "com.tmri.app.harmony12123",
+     "byBundleName": "交管12123",
+     "byIdPkg": "com.tmri.app.harmony12123",
+     "byIdName": "交管12123"
+    }
+   ]
   },
   {
    "seed": "航旅纵横",
    "category": "exclude",
    "verifiedBundle": "com.umetrip.hm.app",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.umetrip.hm.app",
+    "com.atomicservice.5765880207855457039"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "航旅纵横",
+     "pkgName": "com.umetrip.hm.app",
+     "appId": "C5765880207854461023",
+     "developerName": "中航信移动科技股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/476eecd679f740da97eedadf250389f1.webp",
+     "version": "8.7.1"
+    },
+    {
+     "name": "航旅纵横",
+     "pkgName": "com.company.umetripWatch",
+     "appId": "C462209939675293952",
+     "developerName": "中航信移动科技股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/watch/icon144/d4123ab6fa604dad8b8fe3bb085f855b.png",
+     "version": "1.5"
+    },
+    {
+     "name": "航旅纵横",
+     "pkgName": "com.atomicservice.5765880207855457039",
+     "appId": "C5765880207855457039",
+     "developerName": "中航信移动科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e040db6791f14e6abb7fa3fd106b54d0.webp",
+     "version": "1.0.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.umetrip.hm.app",
+     "appId": "C5765880207854461023",
+     "developerName": "中航信移动科技股份有限公司",
+     "byBundlePkg": "com.umetrip.hm.app",
+     "byBundleName": "航旅纵横",
+     "byIdPkg": "com.umetrip.hm.app",
+     "byIdName": "航旅纵横"
+    },
+    {
+     "bundle": "com.atomicservice.5765880207855457039",
+     "appId": "C5765880207855457039",
+     "developerName": "中航信移动科技有限公司",
+     "byBundlePkg": "com.atomicservice.5765880207855457039",
+     "byBundleName": "航旅纵横",
+     "byIdPkg": "com.atomicservice.5765880207855457039",
+     "byIdName": "航旅纵横"
+    }
+   ]
   },
   {
    "seed": "国家医保服务平台",
    "category": "exclude",
    "verifiedBundle": "cn.hsa.app.hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.hsa.app.hos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "国家医保服务平台",
+     "pkgName": "cn.hsa.app.hos",
+     "appId": "C6917578699992887492",
+     "developerName": "国家医疗保障局",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bac849cc43624664b87b16015619c325.webp",
+     "version": "1.3.50.3100"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.hsa.app.hos",
+     "appId": "C6917578699992887492",
+     "developerName": "国家医疗保障局",
+     "byBundlePkg": "cn.hsa.app.hos",
+     "byBundleName": "国家医保服务平台",
+     "byIdPkg": "cn.hsa.app.hos",
+     "byIdName": "国家医保服务平台"
+    }
+   ]
   },
   {
    "seed": "优酷",
@@ -843,325 +2603,1134 @@
    "seed": "咪咕视频",
    "category": "exclude",
    "verifiedBundle": "com.cmcc.cmvideohm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.cmcc.cmvideohm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "咪咕视频",
+     "pkgName": "com.cmcc.cmvideohm",
+     "appId": "C5765880207853254737",
+     "developerName": "咪咕视讯科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6b3ec3b359bd47d7974f4930143e5b9e.webp",
+     "version": "6.5.80"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.cmcc.cmvideohm",
+     "appId": "C5765880207853254737",
+     "developerName": "咪咕视讯科技有限公司",
+     "byBundlePkg": "com.cmcc.cmvideohm",
+     "byBundleName": "咪咕视频",
+     "byIdPkg": "com.cmcc.cmvideohm",
+     "byIdName": "咪咕视频"
+    }
+   ]
   },
   {
    "seed": "菜鸟",
    "category": "exclude",
    "verifiedBundle": "com.cainiao.cainiao4hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.cainiao.cainiao4hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "菜鸟",
+     "pkgName": "com.cainiao.cainiao4hmos",
+     "appId": "C5765880207854134599",
+     "developerName": "杭州菜鸟物流信息科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bc6f43aad55e4999b6b67f91b4ed5a4a.webp",
+     "version": "8.11.426"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.cainiao.cainiao4hmos",
+     "appId": "C5765880207854134599",
+     "developerName": "杭州菜鸟物流信息科技有限公司",
+     "byBundlePkg": "com.cainiao.cainiao4hmos",
+     "byBundleName": "菜鸟",
+     "byIdPkg": "com.cainiao.cainiao4hmos",
+     "byIdName": "菜鸟"
+    }
+   ]
   },
   {
    "seed": "豆瓣",
    "category": "exclude",
    "verifiedBundle": "com.douban.frodo.hap",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.douban.frodo.hap"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "豆瓣",
+     "pkgName": "com.douban.frodo.hap",
+     "appId": "C5765880207853753491",
+     "developerName": "北京豆网科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ef2f39e736af489d9e5a778f31fae09f.webp",
+     "version": "7.37.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.douban.frodo.hap",
+     "appId": "C5765880207853753491",
+     "developerName": "北京豆网科技有限公司",
+     "byBundlePkg": "com.douban.frodo.hap",
+     "byBundleName": "豆瓣",
+     "byIdPkg": "com.douban.frodo.hap",
+     "byIdName": "豆瓣"
+    }
+   ]
   },
   {
    "seed": "Soul",
    "category": "exclude",
    "verifiedBundle": "com.soul.soulapp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.soul.soulapp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "Soul",
+     "pkgName": "com.soul.soulapp",
+     "appId": "C5765880207853394487",
+     "developerName": "上海任意门科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6df649c470e6450b95db095fd1b4ccb3.webp",
+     "version": "6.40.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.soul.soulapp",
+     "appId": "C5765880207853394487",
+     "developerName": "上海任意门科技有限公司",
+     "byBundlePkg": "com.soul.soulapp",
+     "byBundleName": "Soul",
+     "byIdPkg": "com.soul.soulapp",
+     "byIdName": "Soul"
+    }
+   ]
   },
   {
    "seed": "七猫免费小说",
    "category": "exclude",
    "verifiedBundle": "com.qimao.novel",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.qimao.novel"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "七猫免费小说",
+     "pkgName": "com.qimao.novel",
+     "appId": "C5765880207854241299",
+     "developerName": "上海七猫文化传媒有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0d8d210eb3654cc9a1de66d2609429fd.webp",
+     "version": "8.14.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.qimao.novel",
+     "appId": "C5765880207854241299",
+     "developerName": "上海七猫文化传媒有限公司",
+     "byBundlePkg": "com.qimao.novel",
+     "byBundleName": "七猫免费小说",
+     "byIdPkg": "com.qimao.novel",
+     "byIdName": "七猫免费小说"
+    }
+   ]
   },
   {
    "seed": "快看漫画",
    "category": "exclude",
    "verifiedBundle": "com.kuaikan.world",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.kuaikan.world"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "快看漫画",
+     "pkgName": "com.kuaikan.world",
+     "appId": "C5765880207854960677",
+     "developerName": "快看世界（北京）科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5f5aed7ff0d64cb3a4cc8e59dea80253.webp",
+     "version": "8.23.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.kuaikan.world",
+     "appId": "C5765880207854960677",
+     "developerName": "快看世界（北京）科技有限公司",
+     "byBundlePkg": "com.kuaikan.world",
+     "byBundleName": "快看漫画",
+     "byIdPkg": "com.kuaikan.world",
+     "byIdName": "快看漫画"
+    }
+   ]
   },
   {
    "seed": "咪咕悦看",
    "category": "exclude",
    "verifiedBundle": "com.migu.cmread.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.migu.cmread.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "咪咕悦看",
+     "pkgName": "com.migu.cmread.hm",
+     "appId": "C5765880207855018749",
+     "developerName": "咪咕数字传媒有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d86f9cfb1586454fbcdb4e7b61578387.webp",
+     "version": "11.11.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.migu.cmread.hm",
+     "appId": "C5765880207855018749",
+     "developerName": "咪咕数字传媒有限公司",
+     "byBundlePkg": "com.migu.cmread.hm",
+     "byBundleName": "咪咕悦看",
+     "byIdPkg": "com.migu.cmread.hm",
+     "byIdName": "咪咕悦看"
+    }
+   ]
   },
   {
    "seed": "京东读书",
    "category": "exclude",
    "verifiedBundle": "com.jd.app.reader.hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.jd.app.reader.hos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "京东读书",
+     "pkgName": "com.jd.app.reader.hos",
+     "appId": "C6917561975170776755",
+     "developerName": "北京京东叁佰陆拾度电子商务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/116a455a998e4faca425517e6237601c.webp",
+     "version": "4.80.05"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.jd.app.reader.hos",
+     "appId": "C6917561975170776755",
+     "developerName": "北京京东叁佰陆拾度电子商务有限公司",
+     "byBundlePkg": "com.jd.app.reader.hos",
+     "byBundleName": "京东读书",
+     "byIdPkg": "com.jd.app.reader.hos",
+     "byIdName": "京东读书"
+    }
+   ]
   },
   {
    "seed": "哔哩哔哩漫画",
    "category": "exclude",
    "verifiedBundle": "yylx.bilibili.comic",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "yylx.bilibili.comic"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "哔哩哔哩漫画",
+     "pkgName": "yylx.bilibili.comic",
+     "appId": "C5765880207855098311",
+     "developerName": "上海呵呵呵文化传播有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8aa64ceddf564f3da16babbb37574d3c.webp",
+     "version": "7.8.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "yylx.bilibili.comic",
+     "appId": "C5765880207855098311",
+     "developerName": "上海呵呵呵文化传播有限公司",
+     "byBundlePkg": "yylx.bilibili.comic",
+     "byBundleName": "哔哩哔哩漫画",
+     "byIdPkg": "yylx.bilibili.comic",
+     "byIdName": "哔哩哔哩漫画"
+    }
+   ]
   },
   {
    "seed": "懒人听书",
    "category": "exclude",
    "verifiedBundle": "bubei.tingshu.hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "bubei.tingshu.hos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "懒人听书",
+     "pkgName": "bubei.tingshu.hos",
+     "appId": "C5765880207853907497",
+     "developerName": "深圳市懒人在线科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fd2eb4b6d4c54d15a90220db444751fd.webp",
+     "version": "3.5.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "bubei.tingshu.hos",
+     "appId": "C5765880207853907497",
+     "developerName": "深圳市懒人在线科技有限公司",
+     "byBundlePkg": "bubei.tingshu.hos",
+     "byBundleName": "懒人听书",
+     "byIdPkg": "bubei.tingshu.hos",
+     "byIdName": "懒人听书"
+    }
+   ]
   },
   {
    "seed": "直播吧",
    "category": "exclude",
    "verifiedBundle": "com.zhibo8.hmclient",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.zhibo8.hmclient"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "直播吧",
+     "pkgName": "com.zhibo8.hmclient",
+     "appId": "C5765880207853341495",
+     "developerName": "厦门傲播网络科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/64aebc58196c4d4c9704066593af23c0.webp",
+     "version": "1.6.7"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zhibo8.hmclient",
+     "appId": "C5765880207853341495",
+     "developerName": "厦门傲播网络科技有限公司",
+     "byBundlePkg": "com.zhibo8.hmclient",
+     "byBundleName": "直播吧",
+     "byIdPkg": "com.zhibo8.hmclient",
+     "byIdName": "直播吧"
+    }
+   ]
   },
   {
    "seed": "虎扑",
    "category": "exclude",
    "verifiedBundle": "com.hupu.heroes",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.hupu.heroes"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "虎扑",
+     "pkgName": "com.hupu.heroes",
+     "appId": "C5765880207854612841",
+     "developerName": "上海匡慧网络科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4597eeeaa8b74cd1a0e58777d250f1aa.webp",
+     "version": "8.2.51"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.hupu.heroes",
+     "appId": "C5765880207854612841",
+     "developerName": "上海匡慧网络科技有限公司",
+     "byBundlePkg": "com.hupu.heroes",
+     "byBundleName": "虎扑",
+     "byIdPkg": "com.hupu.heroes",
+     "byIdName": "虎扑"
+    }
+   ]
   },
   {
    "seed": "盐言故事",
    "category": "exclude",
    "verifiedBundle": "com.zhihu.vip.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.zhihu.vip.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "盐言故事",
+     "pkgName": "com.zhihu.vip.hmos",
+     "appId": "C6917571443665619579",
+     "developerName": "北京智者天下科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/02d826af082a48daad90f1a54fea5aa6.webp",
+     "version": "1.95.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zhihu.vip.hmos",
+     "appId": "C6917571443665619579",
+     "developerName": "北京智者天下科技有限公司",
+     "byBundlePkg": "com.zhihu.vip.hmos",
+     "byBundleName": "盐言故事",
+     "byIdPkg": "com.zhihu.vip.hmos",
+     "byIdName": "盐言故事"
+    }
+   ]
   },
   {
    "seed": "简讯",
    "category": "exclude",
    "verifiedBundle": "com.tipsoon.harm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tipsoon.harm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "简讯",
+     "pkgName": "com.tipsoon.harm",
+     "appId": "C5765880207854167531",
+     "developerName": "成都黑领科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a2c13da980c34f4f9f286ac51a332abb.webp",
+     "version": "5.2.2"
+    },
+    {
+     "name": "简讯",
+     "pkgName": "com.atomicservice.5765880207856178593",
+     "appId": "C5765880207856178593",
+     "developerName": "成都黑领科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7eb79a645adf403db716ebffe4ba837b.webp",
+     "version": "1.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tipsoon.harm",
+     "appId": "C5765880207854167531",
+     "developerName": "成都黑领科技有限公司",
+     "byBundlePkg": "com.tipsoon.harm",
+     "byBundleName": "简讯",
+     "byIdPkg": "com.tipsoon.harm",
+     "byIdName": "简讯"
+    },
+    {
+     "bundle": "com.atomicservice.5765880207856178593",
+     "appId": "C5765880207856178593",
+     "developerName": "成都黑领科技有限公司",
+     "byBundlePkg": null,
+     "byBundleName": null,
+     "byIdPkg": null,
+     "byIdName": null
+    }
+   ]
   },
   {
    "seed": "画涯",
    "category": "exclude",
    "verifiedBundle": "com.huaya.view",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.huaya.view"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "画涯",
+     "pkgName": "com.huaya.view",
+     "appId": "C6917587448530886182",
+     "developerName": "福州市画涯网络科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/385324816c27498587b5206308b2b939.webp",
+     "version": "2.1.8"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.huaya.view",
+     "appId": "C6917587448530886182",
+     "developerName": "福州市画涯网络科技有限公司",
+     "byBundlePkg": "com.huaya.view",
+     "byBundleName": "画涯",
+     "byIdPkg": "com.huaya.view",
+     "byIdName": "画涯"
+    }
+   ]
   },
   {
    "seed": "京东金融",
    "category": "exclude",
    "verifiedBundle": "com.jd.jrapp.hongmeng",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.jd.jrapp.hongmeng"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "京东金融",
+     "pkgName": "com.jd.jrapp.hongmeng",
+     "appId": "C5765880207853800297",
+     "developerName": "京东科技控股股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/78b4313da126423aafba82f1d25020d0.webp",
+     "version": "8.3.10"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.jd.jrapp.hongmeng",
+     "appId": "C5765880207853800297",
+     "developerName": "京东科技控股股份有限公司",
+     "byBundlePkg": "com.jd.jrapp.hongmeng",
+     "byBundleName": "京东金融",
+     "byIdPkg": "com.jd.jrapp.hongmeng",
+     "byIdName": "京东金融"
+    }
+   ]
   },
   {
    "seed": "东方财富",
    "category": "exclude",
    "verifiedBundle": "com.eastmoney.hmn.berlin",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.eastmoney.hmn.berlin"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "东方财富",
+     "pkgName": "com.eastmoney.hmn.berlin",
+     "appId": "C1250032724710809984",
+     "developerName": "东方财富信息股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c8cd8b96c11f4b7aad8619de44dd8a10.webp",
+     "version": "1.25.4"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.eastmoney.hmn.berlin",
+     "appId": "C1250032724710809984",
+     "developerName": "东方财富信息股份有限公司",
+     "byBundlePkg": "com.eastmoney.hmn.berlin",
+     "byBundleName": "东方财富",
+     "byIdPkg": "com.eastmoney.hmn.berlin",
+     "byIdName": "东方财富"
+    }
+   ]
   },
   {
    "seed": "同花顺",
    "category": "exclude",
    "verifiedBundle": "com.hexin.hmn.sjcg",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.hexin.hmn.sjcg"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "同花顺",
+     "pkgName": "com.hexin.hmn.sjcg",
+     "appId": "C5765880207854445241",
+     "developerName": "浙江同花顺云软件有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6707f24fb3aa4c2a88c9f5ed9e44656a.webp",
+     "version": "12.51.00"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.hexin.hmn.sjcg",
+     "appId": "C5765880207854445241",
+     "developerName": "浙江同花顺云软件有限公司",
+     "byBundlePkg": "com.hexin.hmn.sjcg",
+     "byBundleName": "同花顺",
+     "byIdPkg": "com.hexin.hmn.sjcg",
+     "byIdName": "同花顺"
+    }
+   ]
   },
   {
    "seed": "浦发银行",
    "category": "exclude",
    "verifiedBundle": "cn.com.spdb.mobilebank.hos.per",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.com.spdb.mobilebank.hos.per"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "浦发银行",
+     "pkgName": "cn.com.spdb.mobilebank.hos.per",
+     "appId": "C5765880207854260433",
+     "developerName": "上海浦东发展银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/775e5ea23ca44e5e97b0af14d1a18c15.webp",
+     "version": "16.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.com.spdb.mobilebank.hos.per",
+     "appId": "C5765880207854260433",
+     "developerName": "上海浦东发展银行股份有限公司",
+     "byBundlePkg": "cn.com.spdb.mobilebank.hos.per",
+     "byBundleName": "浦发银行",
+     "byIdPkg": "cn.com.spdb.mobilebank.hos.per",
+     "byIdName": "浦发银行"
+    }
+   ]
   },
   {
    "seed": "江苏银行",
    "category": "exclude",
    "verifiedBundle": "cn.jsbank.china",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.jsbank.china"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "江苏银行",
+     "pkgName": "cn.jsbank.china",
+     "appId": "C5765880207854989031",
+     "developerName": "江苏银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/59e969b4fe1e4250b7528ca7561fac3e.webp",
+     "version": "10.4.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.jsbank.china",
+     "appId": "C5765880207854989031",
+     "developerName": "江苏银行股份有限公司",
+     "byBundlePkg": "cn.jsbank.china",
+     "byBundleName": "江苏银行",
+     "byIdPkg": "cn.jsbank.china",
+     "byIdName": "江苏银行"
+    }
+   ]
   },
   {
    "seed": "宁波银行",
    "category": "exclude",
    "verifiedBundle": "com.nbcb.mobilebank",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.nbcb.mobilebank"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "宁波银行",
+     "pkgName": "com.nbcb.mobilebank",
+     "appId": "C5765880207854065093",
+     "developerName": "宁波银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/96dc588b47b5484d8f66994a3f0e567b.webp",
+     "version": "8.2.9"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.nbcb.mobilebank",
+     "appId": "C5765880207854065093",
+     "developerName": "宁波银行股份有限公司",
+     "byBundlePkg": "com.nbcb.mobilebank",
+     "byBundleName": "宁波银行",
+     "byIdPkg": "com.nbcb.mobilebank",
+     "byIdName": "宁波银行"
+    }
+   ]
   },
   {
    "seed": "南京银行",
    "category": "exclude",
    "verifiedBundle": "cn.com.njcb.app.mobilebank",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.com.njcb.app.mobilebank"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "南京银行",
+     "pkgName": "cn.com.njcb.app.mobilebank",
+     "appId": "C5765880207854365987",
+     "developerName": "南京银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e2d55dfd61bd4a7b850870964570bff4.webp",
+     "version": "8.2.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.com.njcb.app.mobilebank",
+     "appId": "C5765880207854365987",
+     "developerName": "南京银行股份有限公司",
+     "byBundlePkg": "cn.com.njcb.app.mobilebank",
+     "byBundleName": "南京银行",
+     "byIdPkg": "cn.com.njcb.app.mobilebank",
+     "byIdName": "南京银行"
+    }
+   ]
   },
   {
    "seed": "浙商银行",
    "category": "exclude",
    "verifiedBundle": "com.czbank.mbankharmony",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.czbank.mbankharmony"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "浙商银行",
+     "pkgName": "com.czbank.mbankharmony",
+     "appId": "C5765880207854920567",
+     "developerName": "浙商银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/55d62393dee241cc9da8ad59a17503f5.webp",
+     "version": "6.2.9"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.czbank.mbankharmony",
+     "appId": "C5765880207854920567",
+     "developerName": "浙商银行股份有限公司",
+     "byBundlePkg": "com.czbank.mbankharmony",
+     "byBundleName": "浙商银行",
+     "byIdPkg": "com.czbank.mbankharmony",
+     "byIdName": "浙商银行"
+    }
+   ]
   },
   {
    "seed": "微众银行",
    "category": "exclude",
    "verifiedBundle": "com.webank.wemoney.ohapp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.webank.wemoney.ohapp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "微众银行",
+     "pkgName": "com.webank.wemoney.ohapp",
+     "appId": "C5765880207855719009",
+     "developerName": "深圳前海微众银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/61daebd7c0d84bdf820180733bfd751b.webp",
+     "version": "9.5.7"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.webank.wemoney.ohapp",
+     "appId": "C5765880207855719009",
+     "developerName": "深圳前海微众银行股份有限公司",
+     "byBundlePkg": "com.webank.wemoney.ohapp",
+     "byBundleName": "微众银行",
+     "byIdPkg": "com.webank.wemoney.ohapp",
+     "byIdName": "微众银行"
+    }
+   ]
   },
   {
    "seed": "中国电信",
    "category": "exclude",
    "verifiedBundle": "com.ct.client.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ct.client.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "中国电信",
+     "pkgName": "com.ct.client.hm",
+     "appId": "C5765880207854042771",
+     "developerName": "中国电信股份有限公司全渠道运营中心",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a222c8bbc7004c52a55de0a5208eb209.webp",
+     "version": "13.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ct.client.hm",
+     "appId": "C5765880207854042771",
+     "developerName": "中国电信股份有限公司全渠道运营中心",
+     "byBundlePkg": "com.ct.client.hm",
+     "byBundleName": "中国电信",
+     "byIdPkg": "com.ct.client.hm",
+     "byIdName": "中国电信"
+    }
+   ]
   },
   {
    "seed": "电子社保卡",
    "category": "exclude",
    "verifiedBundle": "com.esscard.esscardapp_harmonyos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.esscard.esscardapp_harmonyos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "电子社保卡",
+     "pkgName": "com.esscard.esscardapp_harmonyos",
+     "appId": "C5765880207854065653",
+     "developerName": "金保信社保卡科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/39f37940210c48cf8ccfb1132315f87c.webp",
+     "version": "4.9.8"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.esscard.esscardapp_harmonyos",
+     "appId": "C5765880207854065653",
+     "developerName": "金保信社保卡科技有限公司",
+     "byBundlePkg": "com.esscard.esscardapp_harmonyos",
+     "byBundleName": "电子社保卡",
+     "byIdPkg": "com.esscard.esscardapp_harmonyos",
+     "byIdName": "电子社保卡"
+    }
+   ]
   },
   {
    "seed": "国家政务服务平台",
    "category": "exclude",
    "verifiedBundle": "com.service.harmenyos.gov.cn",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.service.harmenyos.gov.cn",
+    "com.atomicservice.6917607363859211841"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "国家政务服务平台",
+     "pkgName": "com.service.harmenyos.gov.cn",
+     "appId": "C5765880207854970747",
+     "developerName": "国务院办公厅",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2be15fa6b7b74b3889c779fc2bcf268f.webp",
+     "version": "1.0.6"
+    },
+    {
+     "name": "国家政务服务平台",
+     "pkgName": "com.atomicservice.6917607363859211841",
+     "appId": "C6917607363859211841",
+     "developerName": "国务院办公厅",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/99951c840ba1445cb9f9962046cdeac4.webp",
+     "version": "1.0.4"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.service.harmenyos.gov.cn",
+     "appId": "C5765880207854970747",
+     "developerName": "国务院办公厅",
+     "byBundlePkg": "com.service.harmenyos.gov.cn",
+     "byBundleName": "国家政务服务平台",
+     "byIdPkg": "com.service.harmenyos.gov.cn",
+     "byIdName": "国家政务服务平台"
+    },
+    {
+     "bundle": "com.atomicservice.6917607363859211841",
+     "appId": "C6917607363859211841",
+     "developerName": "国务院办公厅",
+     "byBundlePkg": "com.atomicservice.6917607363859211841",
+     "byBundleName": "国家政务服务平台",
+     "byIdPkg": "com.atomicservice.6917607363859211841",
+     "byIdName": "国家政务服务平台"
+    }
+   ]
   },
   {
    "seed": "浙里办",
    "category": "exclude",
    "verifiedBundle": "zjzwfw.gov.cn",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "zjzwfw.gov.cn"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "浙里办",
+     "pkgName": "zjzwfw.gov.cn",
+     "appId": "C5765880207854006909",
+     "developerName": "数字浙江技术运营有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/170bd135e4b847d38f3b13975f396487.webp",
+     "version": "7.3.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "zjzwfw.gov.cn",
+     "appId": "C5765880207854006909",
+     "developerName": "数字浙江技术运营有限公司",
+     "byBundlePkg": "zjzwfw.gov.cn",
+     "byBundleName": "浙里办",
+     "byIdPkg": "zjzwfw.gov.cn",
+     "byIdName": "浙里办"
+    }
+   ]
   },
   {
    "seed": "掌上12333",
    "category": "exclude",
    "verifiedBundle": "com.ylzinfo.chinahrss.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ylzinfo.chinahrss.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "掌上12333",
+     "pkgName": "com.ylzinfo.chinahrss.hm",
+     "appId": "C5765880207855350149",
+     "developerName": "人力资源和社会保障部信息中心",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c37a1539017c4d4f877c879c9d924f2c.webp",
+     "version": "1.0.9"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ylzinfo.chinahrss.hm",
+     "appId": "C5765880207855350149",
+     "developerName": "人力资源和社会保障部信息中心",
+     "byBundlePkg": "com.ylzinfo.chinahrss.hm",
+     "byBundleName": "掌上12333",
+     "byIdPkg": "com.ylzinfo.chinahrss.hm",
+     "byIdName": "掌上12333"
+    }
+   ]
   },
   {
    "seed": "苏宁易购",
    "category": "exclude",
    "verifiedBundle": "com.suning.ebuy.hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.suning.ebuy.hos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "苏宁易购",
+     "pkgName": "com.suning.ebuy.hos",
+     "appId": "C5765880207854634971",
+     "developerName": "深圳市云网万店电子商务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/adc53b68823b4519b1545666283f17bb.webp",
+     "version": "1.3.4"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.suning.ebuy.hos",
+     "appId": "C5765880207854634971",
+     "developerName": "深圳市云网万店电子商务有限公司",
+     "byBundlePkg": "com.suning.ebuy.hos",
+     "byBundleName": "苏宁易购",
+     "byIdPkg": "com.suning.ebuy.hos",
+     "byIdName": "苏宁易购"
+    }
+   ]
   },
   {
    "seed": "抖音商城",
    "category": "exclude",
    "verifiedBundle": "com.ss.hm.ugc.aweme.livelite",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ss.hm.ugc.aweme.livelite"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "抖音商城",
+     "pkgName": "com.ss.hm.ugc.aweme.livelite",
+     "appId": "C6917596830735478140",
+     "developerName": "北京抖音科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/cf32c12f21c649b1bb4b6a43a1c6fd83.webp",
+     "version": "41.4.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ss.hm.ugc.aweme.livelite",
+     "appId": "C6917596830735478140",
+     "developerName": "北京抖音科技有限公司",
+     "byBundlePkg": "com.ss.hm.ugc.aweme.livelite",
+     "byBundleName": "抖音商城",
+     "byIdPkg": "com.ss.hm.ugc.aweme.livelite",
+     "byIdName": "抖音商城"
+    }
+   ]
   },
   {
    "seed": "央视频",
    "category": "exclude",
    "verifiedBundle": "com.cctv.yangshipin.app.harmonyp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.cctv.yangshipin.app.harmonyp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "央视频",
+     "pkgName": "com.cctv.yangshipin.app.harmonyp",
+     "appId": "C5765880207854007011",
+     "developerName": "中央广播电视总台",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c854dd562e3444ca927978a2bd9e72fd.webp",
+     "version": "1.3.2"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.cctv.yangshipin.app.harmonyp",
+     "appId": "C5765880207854007011",
+     "developerName": "中央广播电视总台",
+     "byBundlePkg": "com.cctv.yangshipin.app.harmonyp",
+     "byBundleName": "央视频",
+     "byIdPkg": "com.cctv.yangshipin.app.harmonyp",
+     "byIdName": "央视频"
+    }
+   ]
   },
   {
    "seed": "西瓜视频",
    "category": "exclude",
    "verifiedBundle": "com.ss.hm.article.video",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ss.hm.article.video"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "西瓜视频",
+     "pkgName": "com.ss.hm.article.video",
+     "appId": "C5765880207853771755",
+     "developerName": "北京抖音信息服务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6d40e86804f84a83985d039d92d4d1b6.webp",
+     "version": "14.9.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ss.hm.article.video",
+     "appId": "C5765880207853771755",
+     "developerName": "北京抖音信息服务有限公司",
+     "byBundlePkg": "com.ss.hm.article.video",
+     "byBundleName": "西瓜视频",
+     "byIdPkg": "com.ss.hm.article.video",
+     "byIdName": "西瓜视频"
+    }
+   ]
   },
   {
    "seed": "抖音极速版",
    "category": "exclude",
    "verifiedBundle": "com.ss.hm.ugc.aweme.lite",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ss.hm.ugc.aweme.lite"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "抖音极速版",
+     "pkgName": "com.ss.hm.ugc.aweme.lite",
+     "appId": "C6917596636395606401",
+     "developerName": "北京抖音科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9eeb308cce3e43c58c618eff6290a42d.webp",
+     "version": "41.6.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ss.hm.ugc.aweme.lite",
+     "appId": "C6917596636395606401",
+     "developerName": "北京抖音科技有限公司",
+     "byBundlePkg": "com.ss.hm.ugc.aweme.lite",
+     "byBundleName": "抖音极速版",
+     "byIdPkg": "com.ss.hm.ugc.aweme.lite",
+     "byIdName": "抖音极速版"
+    }
+   ]
   },
   {
    "seed": "咪咕音乐",
    "category": "exclude",
    "verifiedBundle": "cn.migu.music",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.migu.music",
+    "com.atomicservice.6917585302195896610"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "咪咕音乐",
+     "pkgName": "cn.migu.music",
+     "appId": "C5765880207856364773",
+     "developerName": "咪咕音乐有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1bda30f8e45f4b97973c596118bbae0f.webp",
+     "version": "3.11.0"
+    },
+    {
+     "name": "咪咕音乐",
+     "pkgName": "com.atomicservice.6917585302195896610",
+     "appId": "C6917585302195896610",
+     "developerName": "咪咕音乐有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ab16cffe11d646288713b4c7cffd5398.webp",
+     "version": "1.0.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.migu.music",
+     "appId": "C5765880207856364773",
+     "developerName": "咪咕音乐有限公司",
+     "byBundlePkg": "cn.migu.music",
+     "byBundleName": "咪咕音乐",
+     "byIdPkg": "cn.migu.music",
+     "byIdName": "咪咕音乐"
+    },
+    {
+     "bundle": "com.atomicservice.6917585302195896610",
+     "appId": "C6917585302195896610",
+     "developerName": "咪咕音乐有限公司",
+     "byBundlePkg": "com.atomicservice.6917585302195896610",
+     "byBundleName": "咪咕音乐",
+     "byIdPkg": "com.atomicservice.6917585302195896610",
+     "byIdName": "咪咕音乐"
+    }
+   ]
   },
   {
    "seed": "虎牙直播",
    "category": "exclude",
    "verifiedBundle": "com.duowan.hyhos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.duowan.hyhos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "虎牙直播",
+     "pkgName": "com.duowan.hyhos",
+     "appId": "C5765880207854894031",
+     "developerName": "广州虎牙信息科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c4024e99a9ae4ababe7b8ca0b6af8518.webp",
+     "version": "2.22.3"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.duowan.hyhos",
+     "appId": "C5765880207854894031",
+     "developerName": "广州虎牙信息科技有限公司",
+     "byBundlePkg": "com.duowan.hyhos",
+     "byBundleName": "虎牙直播",
+     "byIdPkg": "com.duowan.hyhos",
+     "byIdName": "虎牙直播"
+    }
+   ]
   },
   {
    "seed": "斗鱼",
@@ -1169,125 +3738,433 @@
    "verifiedBundle": "com.douyu.ho.app",
    "confirmedBundles": [],
    "status": "not-indexed",
-   "exactHits": [],
+   "exactHits": [
+    {
+     "name": "斗鱼",
+     "pkgName": "com.douyu.ho.app",
+     "appId": "C5765880207854451737",
+     "developerName": "武汉瓯越网视有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/rearrowcar/57d4d38268f24d4a838d04a75c23ac2c.png",
+     "version": "8.1.1.0"
+    }
+   ],
    "confirmations": []
   },
   {
    "seed": "番茄免费小说",
    "category": "exclude",
    "verifiedBundle": "com.dragon.read.next",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.dragon.read.next"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "番茄免费小说",
+     "pkgName": "com.dragon.read.next",
+     "appId": "C5765880207854136449",
+     "developerName": "北京臻鼎科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5671bef64ffd464eb9020693b5efb3d7.webp",
+     "version": "7.4.9.32"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.dragon.read.next",
+     "appId": "C5765880207854136449",
+     "developerName": "北京臻鼎科技有限公司",
+     "byBundlePkg": "com.dragon.read.next",
+     "byBundleName": "番茄免费小说",
+     "byIdPkg": "com.dragon.read.next",
+     "byIdName": "番茄免费小说"
+    }
+   ]
   },
   {
    "seed": "微信读书",
    "category": "exclude",
    "verifiedBundle": "com.tencent.weread.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.weread.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "微信读书",
+     "pkgName": "com.tencent.weread.hmos",
+     "appId": "C5765880207855467807",
+     "developerName": "广州腾讯科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6621de56a21f43fb89684a962e96b7e6.webp",
+     "version": "10.3.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.weread.hmos",
+     "appId": "C5765880207855467807",
+     "developerName": "广州腾讯科技有限公司",
+     "byBundlePkg": "com.tencent.weread.hmos",
+     "byBundleName": "微信读书",
+     "byIdPkg": "com.tencent.weread.hmos",
+     "byIdName": "微信读书"
+    }
+   ]
   },
   {
    "seed": "QQ阅读",
    "category": "exclude",
    "verifiedBundle": "com.yuewen.qqreaderhm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.yuewen.qqreaderhm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "QQ阅读",
+     "pkgName": "com.yuewen.qqreaderhm",
+     "appId": "C5765880207855302287",
+     "developerName": "上海阅文信息技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/c5f9252edfa74fb18d9706335036a109.webp",
+     "version": "9.0.0.888"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.yuewen.qqreaderhm",
+     "appId": "C5765880207855302287",
+     "developerName": "上海阅文信息技术有限公司",
+     "byBundlePkg": "com.yuewen.qqreaderhm",
+     "byBundleName": "QQ阅读",
+     "byIdPkg": "com.yuewen.qqreaderhm",
+     "byIdName": "QQ阅读"
+    }
+   ]
   },
   {
    "seed": "起点读书",
    "category": "exclude",
    "verifiedBundle": "com.qidian.reader",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.qidian.reader"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "起点读书",
+     "pkgName": "com.qidian.reader",
+     "appId": "C5765880207853818671",
+     "developerName": "上海玄霆娱乐信息科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d072ca67b214427fa97efb83b4249392.webp",
+     "version": "1.2.48"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.qidian.reader",
+     "appId": "C5765880207853818671",
+     "developerName": "上海玄霆娱乐信息科技有限公司",
+     "byBundlePkg": "com.qidian.reader",
+     "byBundleName": "起点读书",
+     "byIdPkg": "com.qidian.reader",
+     "byIdName": "起点读书"
+    }
+   ]
   },
   {
    "seed": "携程旅行",
    "category": "exclude",
    "verifiedBundle": "com.ctrip.harmonynext",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.ctrip.harmonynext"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "携程旅行",
+     "pkgName": "com.ctrip.harmonynext",
+     "appId": "C5765880207853125549",
+     "developerName": "携程计算机技术（上海）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e4b83a370f6f497eb1bf2aea590eaecf.webp",
+     "version": "8.99.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.ctrip.harmonynext",
+     "appId": "C5765880207853125549",
+     "developerName": "携程计算机技术（上海）有限公司",
+     "byBundlePkg": "com.ctrip.harmonynext",
+     "byBundleName": "携程旅行",
+     "byIdPkg": "com.ctrip.harmonynext",
+     "byIdName": "携程旅行"
+    }
+   ]
   },
   {
    "seed": "去哪儿旅行",
    "category": "exclude",
    "verifiedBundle": "com.qunar.hos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.qunar.hos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "去哪儿旅行",
+     "pkgName": "com.qunar.hos",
+     "appId": "C1252704550054290944",
+     "developerName": "北京趣拿软件科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2cc3408f463044e2a75124044f1baf38.webp",
+     "version": "2.4.41"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.qunar.hos",
+     "appId": "C1252704550054290944",
+     "developerName": "北京趣拿软件科技有限公司",
+     "byBundlePkg": "com.qunar.hos",
+     "byBundleName": "去哪儿旅行",
+     "byIdPkg": "com.qunar.hos",
+     "byIdName": "去哪儿旅行"
+    }
+   ]
   },
   {
    "seed": "飞猪旅行",
    "category": "exclude",
    "verifiedBundle": "com.fliggy.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.fliggy.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "飞猪旅行",
+     "pkgName": "com.fliggy.hmos",
+     "appId": "C5765880207854491503",
+     "developerName": "杭州淘美航空服务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d6ad953f964a4254a9e2f97ee7043d08.webp",
+     "version": "10.0.16.105"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.fliggy.hmos",
+     "appId": "C5765880207854491503",
+     "developerName": "杭州淘美航空服务有限公司",
+     "byBundlePkg": "com.fliggy.hmos",
+     "byBundleName": "飞猪旅行",
+     "byIdPkg": "com.fliggy.hmos",
+     "byIdName": "飞猪旅行"
+    }
+   ]
   },
   {
    "seed": "哈啰",
    "category": "exclude",
    "verifiedBundle": "com.hellobike.app",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.hellobike.app"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "哈啰",
+     "pkgName": "com.hellobike.app",
+     "appId": "C5765880207853755677",
+     "developerName": "上海哈啰普惠科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8921c592b65d48339d7eabc062e4dcac.webp",
+     "version": "7.0.80"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.hellobike.app",
+     "appId": "C5765880207853755677",
+     "developerName": "上海哈啰普惠科技有限公司",
+     "byBundlePkg": "com.hellobike.app",
+     "byBundleName": "哈啰",
+     "byIdPkg": "com.hellobike.app",
+     "byIdName": "哈啰"
+    }
+   ]
   },
   {
    "seed": "肯德基",
    "category": "exclude",
    "verifiedBundle": "com.yumc.kfc.superapp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.yumc.kfc.superapp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "肯德基",
+     "pkgName": "com.yumc.kfc.superapp",
+     "appId": "C5765880207853929853",
+     "developerName": "环胜电子商务（上海）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bc6dd58549824c24a7cf22d428415a91.webp",
+     "version": "1.23.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.yumc.kfc.superapp",
+     "appId": "C5765880207853929853",
+     "developerName": "环胜电子商务（上海）有限公司",
+     "byBundlePkg": "com.yumc.kfc.superapp",
+     "byBundleName": "肯德基",
+     "byIdPkg": "com.yumc.kfc.superapp",
+     "byIdName": "肯德基"
+    }
+   ]
   },
   {
    "seed": "麦当劳",
    "category": "exclude",
    "verifiedBundle": "com.mcdonalds.cma.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.mcdonalds.cma.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "麦当劳",
+     "pkgName": "com.mcdonalds.cma.hm",
+     "appId": "C5765880207854237531",
+     "developerName": "金拱门（中国）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/33cd4db657834f46aa77d1d8f72c5deb.webp",
+     "version": "7.0.48.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.mcdonalds.cma.hm",
+     "appId": "C5765880207854237531",
+     "developerName": "金拱门（中国）有限公司",
+     "byBundlePkg": "com.mcdonalds.cma.hm",
+     "byBundleName": "麦当劳",
+     "byIdPkg": "com.mcdonalds.cma.hm",
+     "byIdName": "麦当劳"
+    }
+   ]
   },
   {
    "seed": "瑞幸咖啡",
    "category": "exclude",
    "verifiedBundle": "com.lucky.luckincoffee",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.atomicservice.5765880207856344205",
+    "com.lucky.luckincoffee"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "瑞幸咖啡",
+     "pkgName": "com.atomicservice.5765880207856344205",
+     "appId": "C5765880207856344205",
+     "developerName": "瑞幸咖啡（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ad1c00001a3e472d93d51b3103326db2.webp",
+     "version": "1.0.7"
+    },
+    {
+     "name": "瑞幸咖啡",
+     "pkgName": "com.lucky.luckincoffee",
+     "appId": "C5765880207853341547",
+     "developerName": "瑞幸咖啡（北京）有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3317ca27efde41658db955ef389a255d.webp",
+     "version": "5.6.27"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.atomicservice.5765880207856344205",
+     "appId": "C5765880207856344205",
+     "developerName": "瑞幸咖啡（北京）有限公司",
+     "byBundlePkg": "com.atomicservice.5765880207856344205",
+     "byBundleName": "瑞幸咖啡",
+     "byIdPkg": "com.atomicservice.5765880207856344205",
+     "byIdName": "瑞幸咖啡"
+    },
+    {
+     "bundle": "com.lucky.luckincoffee",
+     "appId": "C5765880207853341547",
+     "developerName": "瑞幸咖啡（北京）有限公司",
+     "byBundlePkg": "com.lucky.luckincoffee",
+     "byBundleName": "瑞幸咖啡",
+     "byIdPkg": "com.lucky.luckincoffee",
+     "byIdName": "瑞幸咖啡"
+    }
+   ]
   },
   {
    "seed": "盒马",
    "category": "exclude",
    "verifiedBundle": "com.wudaokou.hippo_hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.wudaokou.hippo_hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "盒马",
+     "pkgName": "com.wudaokou.hippo_hmos",
+     "appId": "C5765880207854007479",
+     "developerName": "上海盒礼网络技术服务有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/40bcf50377474aa9a6625ff9cb7346e9.webp",
+     "version": "8.15.1.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.wudaokou.hippo_hmos",
+     "appId": "C5765880207854007479",
+     "developerName": "上海盒礼网络技术服务有限公司",
+     "byBundlePkg": "com.wudaokou.hippo_hmos",
+     "byBundleName": "盒马",
+     "byIdPkg": "com.wudaokou.hippo_hmos",
+     "byIdName": "盒马"
+    }
+   ]
   },
   {
    "seed": "BOSS直聘",
    "category": "exclude",
    "verifiedBundle": "com.bzl.bosszhipin",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.bzl.bosszhipin"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "BOSS直聘",
+     "pkgName": "com.bzl.bosszhipin",
+     "appId": "C5765880207854664873",
+     "developerName": "北京华品博睿网络技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fe19342ce2e74dd4b86acfbbe6d2c788.webp",
+     "version": "14.220"
+    },
+    {
+     "name": "BOSS直聘",
+     "pkgName": "com.bosszhipin.desktop",
+     "appId": "C6917606650678505482",
+     "developerName": "北京华品博睿网络技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/a7558d1e321e4f3496cf4a3fcf9340fe.png",
+     "version": "1.7.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.bzl.bosszhipin",
+     "appId": "C5765880207854664873",
+     "developerName": "北京华品博睿网络技术有限公司",
+     "byBundlePkg": "com.bzl.bosszhipin",
+     "byBundleName": "BOSS直聘",
+     "byIdPkg": "com.bzl.bosszhipin",
+     "byIdName": "BOSS直聘"
+    }
+   ]
   },
   {
    "seed": "贝壳找房",
@@ -1302,172 +4179,597 @@
    "seed": "百度网盘",
    "category": "exclude",
    "verifiedBundle": "com.baidu.netdisk.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.baidu.netdisk.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "百度网盘",
+     "pkgName": "com.baidu.netdisk.hmos",
+     "appId": "C5765880207854410709",
+     "developerName": "北京度友科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/88a4eaa9085941d4bb4d7c5a1493d334.webp",
+     "version": "13.40.0"
+    },
+    {
+     "name": "百度网盘",
+     "pkgName": "com.baidu.netdisk.hmpc",
+     "appId": "C6917571717824316466",
+     "developerName": "北京度友科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/34be95d557bd461b96579e3fe2e952f6.png",
+     "version": "8.11.2"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.baidu.netdisk.hmos",
+     "appId": "C5765880207854410709",
+     "developerName": "北京度友科技有限公司",
+     "byBundlePkg": "com.baidu.netdisk.hmos",
+     "byBundleName": "百度网盘",
+     "byIdPkg": "com.baidu.netdisk.hmos",
+     "byIdName": "百度网盘"
+    }
+   ]
   },
   {
    "seed": "阿里云盘",
    "category": "exclude",
    "verifiedBundle": "com.alicloud.hmdatabox",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.alicloud.hmdatabox"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "阿里云盘",
+     "pkgName": "com.alicloud.hmdatabox",
+     "appId": "C5765880207854894845",
+     "developerName": "杭州短趣网络传媒技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b13b55657c9b4fe582aacce8e9a64fdd.webp",
+     "version": "2.1.9"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.alicloud.hmdatabox",
+     "appId": "C5765880207854894845",
+     "developerName": "杭州短趣网络传媒技术有限公司",
+     "byBundlePkg": "com.alicloud.hmdatabox",
+     "byBundleName": "阿里云盘",
+     "byIdPkg": "com.alicloud.hmdatabox",
+     "byIdName": "阿里云盘"
+    }
+   ]
   },
   {
    "seed": "夸克",
    "category": "exclude",
    "verifiedBundle": "com.quark.ohosbrowser",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.quark.ohosbrowser"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "夸克",
+     "pkgName": "com.quark.ohosbrowser",
+     "appId": "C5765880207855186737",
+     "developerName": "广州市动悦信息技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/326ab7fd5c4f4f85ba9d4b83c6f8b14c.webp",
+     "version": "10.23.5.257"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.quark.ohosbrowser",
+     "appId": "C5765880207855186737",
+     "developerName": "广州市动悦信息技术有限公司",
+     "byBundlePkg": "com.quark.ohosbrowser",
+     "byBundleName": "夸克",
+     "byIdPkg": "com.quark.ohosbrowser",
+     "byIdName": "夸克"
+    }
+   ]
   },
   {
    "seed": "剪映",
    "category": "exclude",
    "verifiedBundle": "com.lemon.hm.lv",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.lemon.hm.lv"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "剪映",
+     "pkgName": "com.lemon.hm.lv",
+     "appId": "C5765880207855029419",
+     "developerName": "深圳市脸萌科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5333d7aae9774114a12659632df2cebb.webp",
+     "version": "21.1.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.lemon.hm.lv",
+     "appId": "C5765880207855029419",
+     "developerName": "深圳市脸萌科技有限公司",
+     "byBundlePkg": "com.lemon.hm.lv",
+     "byBundleName": "剪映",
+     "byIdPkg": "com.lemon.hm.lv",
+     "byIdName": "剪映"
+    }
+   ]
   },
   {
    "seed": "讯飞输入法",
    "category": "exclude",
    "verifiedBundle": "com.iflytek.inputmethod.iFlytekInputIME",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.iflytek.inputmethod.iFlytekInputIME"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "讯飞输入法",
+     "pkgName": "com.iflytek.inputmethod.iFlytekInputIME",
+     "appId": "C1173759633894955328",
+     "developerName": "科大讯飞股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5512c9e9c1924a1890aa84ad229f3e2a.webp",
+     "version": "2.1.23"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.iflytek.inputmethod.iFlytekInputIME",
+     "appId": "C1173759633894955328",
+     "developerName": "科大讯飞股份有限公司",
+     "byBundlePkg": "com.iflytek.inputmethod.iFlytekInputIME",
+     "byBundleName": "讯飞输入法",
+     "byIdPkg": "com.iflytek.inputmethod.iFlytekInputIME",
+     "byIdName": "讯飞输入法"
+    }
+   ]
   },
   {
    "seed": "QQ邮箱",
    "category": "exclude",
    "verifiedBundle": "com.tencent.qqmail.hmos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.qqmail.hmos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "QQ邮箱",
+     "pkgName": "com.tencent.qqmail.hmos",
+     "appId": "C5765880207855736955",
+     "developerName": "广州腾讯科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/723760bf17ac4a0bbc48f04770694f3c.webp",
+     "version": "7.2.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.qqmail.hmos",
+     "appId": "C5765880207855736955",
+     "developerName": "广州腾讯科技有限公司",
+     "byBundlePkg": "com.tencent.qqmail.hmos",
+     "byBundleName": "QQ邮箱",
+     "byIdPkg": "com.tencent.qqmail.hmos",
+     "byIdName": "QQ邮箱"
+    }
+   ]
   },
   {
    "seed": "学习强国",
    "category": "exclude",
    "verifiedBundle": "cn.xuexi.qg4ohos",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "cn.xuexi.qg4ohos"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "学习强国",
+     "pkgName": "cn.xuexi.qg4ohos",
+     "appId": "C5765880207854469957",
+     "developerName": "中央宣传部宣传舆情研究中心（中央宣传部思想政治工作研究所）",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d68fd4e2bd924ac29a94978c8eb52439.webp",
+     "version": "1.12.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "cn.xuexi.qg4ohos",
+     "appId": "C5765880207854469957",
+     "developerName": "中央宣传部宣传舆情研究中心（中央宣传部思想政治工作研究所）",
+     "byBundlePkg": "cn.xuexi.qg4ohos",
+     "byBundleName": "学习强国",
+     "byIdPkg": "cn.xuexi.qg4ohos",
+     "byIdName": "学习强国"
+    }
+   ]
   },
   {
    "seed": "作业帮",
    "category": "exclude",
    "verifiedBundle": "com.zuoyebang.homework",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.zuoyebang.homework"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "作业帮",
+     "pkgName": "com.zuoyebang.homework",
+     "appId": "C5765880207854185193",
+     "developerName": "广州极目未来文化科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5bb2b0e36760451fae6a8a286d7113c1.webp",
+     "version": "14.44.0"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zuoyebang.homework",
+     "appId": "C5765880207854185193",
+     "developerName": "广州极目未来文化科技有限公司",
+     "byBundlePkg": "com.zuoyebang.homework",
+     "byBundleName": "作业帮",
+     "byIdPkg": "com.zuoyebang.homework",
+     "byIdName": "作业帮"
+    }
+   ]
   },
   {
    "seed": "Keep",
    "category": "exclude",
    "verifiedBundle": "com.gotokeep.hm.keep",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.gotokeep.hm.keep",
+    "com.atomicservice.6917578852620866570"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "Keep",
+     "pkgName": "com.gotokeep.hm.keep",
+     "appId": "C5765880207854347631",
+     "developerName": "北京卡路里科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a858e43d62c64eeca3a10cb003b9673d.webp",
+     "version": "2.0.3"
+    },
+    {
+     "name": "Keep",
+     "pkgName": "com.atomicservice.6917578852620866570",
+     "appId": "C6917578852620866570",
+     "developerName": "北京卡路里科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/73a3586924d64559b5dfe6adcd13ccd5.webp",
+     "version": "1.0.8"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.gotokeep.hm.keep",
+     "appId": "C5765880207854347631",
+     "developerName": "北京卡路里科技有限公司",
+     "byBundlePkg": "com.gotokeep.hm.keep",
+     "byBundleName": "Keep",
+     "byIdPkg": "com.gotokeep.hm.keep",
+     "byIdName": "Keep"
+    },
+    {
+     "bundle": "com.atomicservice.6917578852620866570",
+     "appId": "C6917578852620866570",
+     "developerName": "北京卡路里科技有限公司",
+     "byBundlePkg": "com.atomicservice.6917578852620866570",
+     "byBundleName": "Keep",
+     "byIdPkg": "com.atomicservice.6917578852620866570",
+     "byIdName": "Keep"
+    }
+   ]
   },
   {
    "seed": "王者荣耀",
    "category": "exclude",
    "verifiedBundle": "com.tencent.tmgp.sgame.hw",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.tmgp.sgame.hw"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "王者荣耀",
+     "pkgName": "com.tencent.tmgp.sgame.hw",
+     "appId": "C5765880207855377961",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/cdc1e5d8f0c842fd9585545ca4ad16ab.webp",
+     "version": "12.1.1.1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.tmgp.sgame.hw",
+     "appId": "C5765880207855377961",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "byBundlePkg": "com.tencent.tmgp.sgame.hw",
+     "byBundleName": "王者荣耀",
+     "byIdPkg": "com.tencent.tmgp.sgame.hw",
+     "byIdName": "王者荣耀"
+    }
+   ]
   },
   {
    "seed": "和平精英",
    "category": "exclude",
    "verifiedBundle": "com.tencent.tmgp.pubgmhd.hw",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.tmgp.pubgmhd.hw"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "和平精英",
+     "pkgName": "com.tencent.tmgp.pubgmhd.hw",
+     "appId": "C5765880207855342173",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/619c58fbebae43858d501b6a0a5b03e8.webp",
+     "version": "1.39.13"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.tmgp.pubgmhd.hw",
+     "appId": "C5765880207855342173",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "byBundlePkg": "com.tencent.tmgp.pubgmhd.hw",
+     "byBundleName": "和平精英",
+     "byIdPkg": "com.tencent.tmgp.pubgmhd.hw",
+     "byIdName": "和平精英"
+    }
+   ]
   },
   {
    "seed": "原神",
    "category": "exclude",
    "verifiedBundle": "com.miHoYo.Yuanshen",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.miHoYo.Yuanshen"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "原神",
+     "pkgName": "com.miHoYo.Yuanshen",
+     "appId": "C5765880207854347801",
+     "developerName": "上海米哈游影铁科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1d519e09334c405492bffbffe6adef61.webp",
+     "version": "7.3.0_49735282_49816948"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.miHoYo.Yuanshen",
+     "appId": "C5765880207854347801",
+     "developerName": "上海米哈游影铁科技有限公司",
+     "byBundlePkg": "com.miHoYo.Yuanshen",
+     "byBundleName": "原神",
+     "byIdPkg": "com.miHoYo.Yuanshen",
+     "byIdName": "原神"
+    }
+   ]
   },
   {
    "seed": "金铲铲之战",
    "category": "exclude",
    "verifiedBundle": "com.tencent.jkchess.huawei",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.tencent.jkchess.huawei"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "金铲铲之战",
+     "pkgName": "com.tencent.jkchess.huawei",
+     "appId": "C5765880207856111295",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/462b5fa6323c4ffb831a8a06cfd835e0.webp",
+     "version": "1.15.36"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.tencent.jkchess.huawei",
+     "appId": "C5765880207856111295",
+     "developerName": "深圳市腾讯计算机系统有限公司",
+     "byBundlePkg": "com.tencent.jkchess.huawei",
+     "byBundleName": "金铲铲之战",
+     "byIdPkg": "com.tencent.jkchess.huawei",
+     "byIdName": "金铲铲之战"
+    }
+   ]
   },
   {
    "seed": "掌阅",
    "category": "exclude",
    "verifiedBundle": "com.zhangyue.ireader.hm",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.zhangyue.ireader.hm"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "掌阅",
+     "pkgName": "com.zhangyue.ireader.hm",
+     "appId": "C5765880207855215087",
+     "developerName": "掌阅科技股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/29826cf3bf054a38b1fb4cdb6329f139.webp",
+     "version": "1.0.27"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zhangyue.ireader.hm",
+     "appId": "C5765880207855215087",
+     "developerName": "掌阅科技股份有限公司",
+     "byBundlePkg": "com.zhangyue.ireader.hm",
+     "byBundleName": "掌阅",
+     "byIdPkg": "com.zhangyue.ireader.hm",
+     "byIdName": "掌阅"
+    }
+   ]
   },
   {
    "seed": "车祸模拟器2",
    "category": "exclude",
    "verifiedBundle": "com.chmnqe.huawei",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.chmnqe.huawei"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "车祸模拟器2",
+     "pkgName": "com.chmnqe.huawei",
+     "appId": "C6917586478153992888",
+     "developerName": "厦门歆阳网络科技有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0c468370abe746ce802f57e1c49488d0.webp",
+     "version": "1"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.chmnqe.huawei",
+     "appId": "C6917586478153992888",
+     "developerName": "厦门歆阳网络科技有限公司",
+     "byBundlePkg": "com.chmnqe.huawei",
+     "byBundleName": "车祸模拟器2",
+     "byIdPkg": "com.chmnqe.huawei",
+     "byIdName": "车祸模拟器2"
+    }
+   ]
   },
   {
    "seed": "咪咪SSH",
    "category": "exclude",
    "verifiedBundle": "com.catssh.zhisibi",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.catssh.zhisibi"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "咪咪SSH",
+     "pkgName": "com.catssh.zhisibi",
+     "appId": "C6917618969542252973",
+     "developerName": "张世博",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2db81ce46e084ea5ac11a50db6812a41.webp",
+     "version": "1.5.29"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.catssh.zhisibi",
+     "appId": "C6917618969542252973",
+     "developerName": "张世博",
+     "byBundlePkg": "com.catssh.zhisibi",
+     "byBundleName": "咪咪SSH",
+     "byIdPkg": "com.catssh.zhisibi",
+     "byIdName": "咪咪SSH"
+    }
+   ]
   },
   {
    "seed": "甘肃银行",
    "category": "exclude",
    "verifiedBundle": "com.gsbankchina.hphone",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.gsbankchina.hphone"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "甘肃银行",
+     "pkgName": "com.gsbankchina.hphone",
+     "appId": "C5765880207854358113",
+     "developerName": "甘肃银行股份有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/08f3db56e2704f14aff8f09fe8ef1387.webp",
+     "version": "8.3.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.gsbankchina.hphone",
+     "appId": "C5765880207854358113",
+     "developerName": "甘肃银行股份有限公司",
+     "byBundlePkg": "com.gsbankchina.hphone",
+     "byBundleName": "甘肃银行",
+     "byIdPkg": "com.gsbankchina.hphone",
+     "byIdName": "甘肃银行"
+    }
+   ]
   },
   {
    "seed": "开发者联盟",
    "category": "exclude",
    "verifiedBundle": "com.huawei.hmsapp.alliance",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.huawei.hmsapp.alliance"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "开发者联盟",
+     "pkgName": "com.huawei.hmsapp.alliance",
+     "appId": "C5765880207853860463",
+     "developerName": "华为软件技术有限公司",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/612f692c9b1f42c09d606c76030b880e.webp",
+     "version": "1.1.2.300"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.huawei.hmsapp.alliance",
+     "appId": "C5765880207853860463",
+     "developerName": "华为软件技术有限公司",
+     "byBundlePkg": "com.huawei.hmsapp.alliance",
+     "byBundleName": "开发者联盟",
+     "byIdPkg": "com.huawei.hmsapp.alliance",
+     "byIdName": "开发者联盟"
+    }
+   ]
   },
   {
    "seed": "咪咪FTP",
    "category": "exclude",
    "verifiedBundle": "com.zhisibi.mimiftp",
-   "confirmedBundles": [],
-   "status": "not-indexed",
-   "exactHits": [],
-   "confirmations": []
+   "confirmedBundles": [
+    "com.zhisibi.mimiftp"
+   ],
+   "status": "match",
+   "exactHits": [
+    {
+     "name": "咪咪FTP",
+     "pkgName": "com.zhisibi.mimiftp",
+     "appId": "C6917619057925325356",
+     "developerName": "张世博",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/84b5c53fea2b4733b5edae252c582242.webp",
+     "version": "1.3.5"
+    }
+   ],
+   "confirmations": [
+    {
+     "bundle": "com.zhisibi.mimiftp",
+     "appId": "C6917619057925325356",
+     "developerName": "张世博",
+     "byBundlePkg": "com.zhisibi.mimiftp",
+     "byBundleName": "咪咪FTP",
+     "byIdPkg": "com.zhisibi.mimiftp",
+     "byIdName": "咪咪FTP"
+    }
+   ]
   }
  ]
 }
