@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-20",
+ "generatedAt": "2026-12-21",
  "results": [
   {
    "seed": "华为浏览器",
@@ -221,8 +221,8 @@
      "pkgName": "com.alipay.mobile.client",
      "appId": "C5765880207853300119",
      "developerName": "支付宝（杭州）数字服务技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ae8d4096b2ab4db6a8919eef029270c3.webp",
-     "version": "12.12.66.5100"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0f8b04a7a05040dd9c5f0675c84e07d3.webp",
+     "version": "12.12.68.5000"
     },
     {
      "name": "支付宝",
@@ -298,8 +298,8 @@
      "pkgName": "com.xunmeng.pinduoduo.hos",
      "appId": "C5765880207855421353",
      "developerName": "上海寻梦信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/33d15b52702847e4a28f7214889ee21f.webp",
-     "version": "8.36.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f6243dc97f6d40b9a5c1e2bd4abbbb75.webp",
+     "version": "8.37.0"
     }
    ],
    "confirmations": [
@@ -919,8 +919,8 @@
      "pkgName": "com.meituan.takeaway",
      "appId": "C5765880207853978109",
      "developerName": "厦门三快在线科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9c6bcb0a1d8f4b4f99180cc2c38bd493.webp",
-     "version": "8.88.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/22360695e08a49fd8f65071ab75cc0eb.webp",
+     "version": "8.89.0"
     },
     {
      "name": "美团外卖",
@@ -1331,8 +1331,8 @@
      "pkgName": "com.ccb.mobilebank.hm",
      "appId": "C5765880207852970537",
      "developerName": "中国建设银行股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8e3922c457d442f398664dc0b7e9cd5d.webp",
-     "version": "9.8.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6387fb87738e4d2d91de961bd1ebc511.webp",
+     "version": "9.8.3"
     }
    ],
    "confirmations": [
