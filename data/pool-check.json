@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-22",
+ "generatedAt": "2026-12-23",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -573,8 +573,8 @@
      "pkgName": "com.hupu.heroes",
      "appId": "C5765880207854612841",
      "developerName": "上海匡慧网络科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4597eeeaa8b74cd1a0e58777d250f1aa.webp",
-     "version": "8.2.51"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2f72275c8948490982a0dc9013303017.webp",
+     "version": "8.2.53"
     }
    ],
    "confirmations": [
