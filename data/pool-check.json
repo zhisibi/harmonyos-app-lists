@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-23",
+ "generatedAt": "2026-12-24",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -462,8 +462,8 @@
      "pkgName": "com.zhibo8.hmclient",
      "appId": "C5765880207853341495",
      "developerName": "厦门傲播网络科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/64aebc58196c4d4c9704066593af23c0.webp",
-     "version": "1.6.7"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/704f5b672888450bb1a94b9a5018d08f.webp",
+     "version": "1.6.8"
     }
    ],
    "confirmations": [
