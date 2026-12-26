@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-26",
  "results": [
   {
    "seed": "华为浏览器",
@@ -389,8 +389,8 @@
      "pkgName": "com.dewu.hos",
      "appId": "C5765880207853455989",
      "developerName": "上海得物信息集团有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3e8f0cadaf3b412fb1dc4500f4c90255.webp",
-     "version": "6.7.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/791fd6797db944e1b21add34d99f019d.webp",
+     "version": "6.7.5"
     },
     {
      "name": "得物",
@@ -436,8 +436,8 @@
      "pkgName": "com.xingin.xhs_hos",
      "appId": "C5765880207852917075",
      "developerName": "行吟信息科技（上海）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2a71c67536d94ebe80a6a937e2a6d47d.webp",
-     "version": "9.59.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2db1747e38b742d0969718db3fa1fda7.webp",
+     "version": "9.60.0"
     }
    ],
    "confirmations": [
@@ -820,8 +820,8 @@
      "pkgName": "com.amap.hmapp",
      "appId": "C1268244389566675520",
      "developerName": "北京高德图强科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a5d36e63e9d442b49f35efdc4a6f915e.webp",
-     "version": "17.06.1.2024"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/996255120a174fd3ba998efb5a42ec3c.webp",
+     "version": "17.07.0.2005"
     },
     {
      "name": "高德地图",
@@ -1261,31 +1261,10 @@
    "seed": "个人所得税",
    "category": "exclude",
    "verifiedBundle": "cn.gov.tax.its.hm",
-   "confirmedBundles": [
-    "cn.gov.tax.its.hm"
-   ],
-   "status": "match",
-   "exactHits": [
-    {
-     "name": "个人所得税",
-     "pkgName": "cn.gov.tax.its.hm",
-     "appId": "C5765880207855037995",
-     "developerName": "国家税务总局税收大数据和风险管理局",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/96ad2af8ca1d4838b4d393ad6977e52f.webp",
-     "version": "2.3.7"
-    }
-   ],
-   "confirmations": [
-    {
-     "bundle": "cn.gov.tax.its.hm",
-     "appId": "C5765880207855037995",
-     "developerName": "国家税务总局税收大数据和风险管理局",
-     "byBundlePkg": "cn.gov.tax.its.hm",
-     "byBundleName": "个人所得税",
-     "byIdPkg": "cn.gov.tax.its.hm",
-     "byIdName": "个人所得税"
-    }
-   ]
+   "confirmedBundles": [],
+   "status": "not-indexed",
+   "exactHits": [],
+   "confirmations": []
   },
   {
    "seed": "中国工商银行",
@@ -1655,8 +1634,8 @@
      "pkgName": "com.zhuanzhuan.hmoszz",
      "appId": "C5765880207853019243",
      "developerName": "北京转转精神科技有限责任公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a1b95ef328a3405898a261f5c15b19ed.webp",
-     "version": "10.33.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/108e3d3409a9456aa8d54576a282fbf3.webp",
+     "version": "10.34.0"
     }
    ],
    "confirmations": [
@@ -3775,8 +3754,8 @@
      "pkgName": "com.dragon.read.next",
      "appId": "C5765880207854136449",
      "developerName": "北京臻鼎科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5671bef64ffd464eb9020693b5efb3d7.webp",
-     "version": "7.4.9.32"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d6de4907669242fd9085cd09e94d29f9.webp",
+     "version": "7.5.1.32"
     }
    ],
    "confirmations": [
@@ -3895,8 +3874,8 @@
      "pkgName": "com.ctrip.harmonynext",
      "appId": "C5765880207853125549",
      "developerName": "携程计算机技术（上海）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e4b83a370f6f497eb1bf2aea590eaecf.webp",
-     "version": "8.99.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bd4def52acba42cbaab09053486e9abe.webp",
+     "version": "8.99.2"
     }
    ],
    "confirmations": [
@@ -3955,8 +3934,8 @@
      "pkgName": "com.fliggy.hmos",
      "appId": "C5765880207854491503",
      "developerName": "杭州淘美航空服务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d6ad953f964a4254a9e2f97ee7043d08.webp",
-     "version": "10.0.16.105"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a9045dd9de64449e91ccccbc08f5bbc4.webp",
+     "version": "10.0.17.104"
     }
    ],
    "confirmations": [
@@ -4084,8 +4063,8 @@
      "pkgName": "com.lucky.luckincoffee",
      "appId": "C5765880207853341547",
      "developerName": "瑞幸咖啡（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3317ca27efde41658db955ef389a255d.webp",
-     "version": "5.6.27"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f2418c631343419489925b95b10a8f1b.webp",
+     "version": "5.6.30"
     }
    ],
    "confirmations": [
@@ -4268,8 +4247,8 @@
      "pkgName": "com.quark.ohosbrowser",
      "appId": "C5765880207855186737",
      "developerName": "广州市动悦信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/326ab7fd5c4f4f85ba9d4b83c6f8b14c.webp",
-     "version": "10.23.5.257"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/45f6e7154c5f467da9c1d5cc19b39b1c.webp",
+     "version": "10.24.0.262"
     }
    ],
    "confirmations": [
@@ -4328,8 +4307,8 @@
      "pkgName": "com.iflytek.inputmethod.iFlytekInputIME",
      "appId": "C1173759633894955328",
      "developerName": "科大讯飞股份有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/5512c9e9c1924a1890aa84ad229f3e2a.webp",
-     "version": "2.1.23"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/976020caee1c40cca9a8f2a8de993008.webp",
+     "version": "2.1.24"
     }
    ],
    "confirmations": [
@@ -4449,8 +4428,8 @@
      "pkgName": "com.gotokeep.hm.keep",
      "appId": "C5765880207854347631",
      "developerName": "北京卡路里科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a858e43d62c64eeca3a10cb003b9673d.webp",
-     "version": "2.0.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/47d922f22229418d96ab4f8dd42696ed.webp",
+     "version": "9.1.10"
     },
     {
      "name": "Keep",
