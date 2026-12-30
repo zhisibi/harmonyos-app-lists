@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-29",
+ "generatedAt": "2026-12-30",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -68,7 +68,7 @@
      "pkgName": "com.qimao.novel",
      "appId": "C5765880207854241299",
      "developerName": "上海七猫文化传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0d8d210eb3654cc9a1de66d2609429fd.webp",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e5b6f769a38c47d5b2e2801871d2fede.webp",
      "version": "8.14.1"
     }
    ],
@@ -203,8 +203,8 @@
      "pkgName": "com.migu.cmread.hm",
      "appId": "C5765880207855018749",
      "developerName": "咪咕数字传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/d86f9cfb1586454fbcdb4e7b61578387.webp",
-     "version": "11.11.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2bc0b9d29ea44188b2cca0d46c4551ee.webp",
+     "version": "11.12.0"
     }
    ],
    "confirmations": [
@@ -351,8 +351,8 @@
      "pkgName": "com.jd.app.reader.hos",
      "appId": "C6917561975170776755",
      "developerName": "北京京东叁佰陆拾度电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/116a455a998e4faca425517e6237601c.webp",
-     "version": "4.80.05"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2d8bc04d7c704f02a3320afdf12770c7.webp",
+     "version": "4.80.06"
     }
    ],
    "confirmations": [
@@ -462,8 +462,8 @@
      "pkgName": "com.zhibo8.hmclient",
      "appId": "C5765880207853341495",
      "developerName": "厦门傲播网络科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/704f5b672888450bb1a94b9a5018d08f.webp",
-     "version": "1.6.8"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/4db32775c33d49599abfbd0de6add383.webp",
+     "version": "1.6.9"
     }
    ],
    "confirmations": [
@@ -713,8 +713,8 @@
      "pkgName": "com.tipsoon.harm",
      "appId": "C5765880207854167531",
      "developerName": "成都黑领科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/a2c13da980c34f4f9f286ac51a332abb.webp",
-     "version": "5.2.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7a83fa3dd40b46dfb47a1e1382a7bef7.webp",
+     "version": "5.2.4"
     },
     {
      "name": "简讯",
