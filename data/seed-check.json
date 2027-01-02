@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2027-01-01",
+ "generatedAt": "2027-01-02",
  "results": [
   {
    "seed": "华为浏览器",
@@ -358,8 +358,8 @@
      "pkgName": "com.vip.hosapp",
      "appId": "C5765880207853897799",
      "developerName": "广州唯品会电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6b450ead49d749b48344f768c64f928d.webp",
-     "version": "9.5.5"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9fcf8081a3af4a579003660fd23ee0c1.webp",
+     "version": "9.6.0"
     }
    ],
    "confirmations": [
@@ -1151,8 +1151,8 @@
      "pkgName": "com.mgtv.phone",
      "appId": "C5765880207853220769",
      "developerName": "湖南快乐阳光互动娱乐传媒有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/9513ccf2259646efab7e3f5dc2d3e84b.webp",
-     "version": "9.2.3"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0085ea4b800d4f40b3d1c1887c29eb38.webp",
+     "version": "9.2.4"
     }
    ],
    "confirmations": [
@@ -2300,8 +2300,8 @@
      "pkgName": "com.netease.cloudmusic.hm",
      "appId": "C5765880207854644683",
      "developerName": "杭州乐读科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/34f339a9ab8146c3958b2e0d7601a632.webp",
-     "version": "9.6.51"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b11d44be508e459d86ff57510f6614b1.webp",
+     "version": "9.6.52"
     },
     {
      "name": "网易云音乐",
@@ -3784,7 +3784,7 @@
      "pkgName": "com.tencent.weread.hmos",
      "appId": "C5765880207855467807",
      "developerName": "广州腾讯科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fc6cb318c7b14b0fa30bd92a9b0d9d2d.webp",
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/92e0063d72554e04a767b277649e7438.webp",
      "version": "11.0.0"
     }
    ],
@@ -4179,8 +4179,8 @@
      "pkgName": "com.baidu.netdisk.hmos",
      "appId": "C5765880207854410709",
      "developerName": "北京度友科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1da384c482b44169a787397aa1216360.webp",
-     "version": "13.41.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1d3959d23e764344a89a68e4e93cb2b2.webp",
+     "version": "13.41.2"
     },
     {
      "name": "百度网盘",
